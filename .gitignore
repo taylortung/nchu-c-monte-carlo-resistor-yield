@@ -1,0 +1,18 @@
+# Compiled binaries & Dev-C++ artifacts
+*.exe
+*.o
+*.out
+*.layout
+Makefile.win
+
+# Custom interactive mode output
+hist_custom.dat
+
+# Office, Editor & OS temporary files
+~$*.pptx
+~$*.docx
+.vscode/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store
