@@ -38,8 +38,9 @@ const DAT_FILES = [
 ];
 
 function sha256File(filepath) {
-  const buf = readFileSync(filepath);
-  return createHash('sha256').update(buf).digest('hex');
+  // 統一將 CRLF 正規化為 LF，確保 Windows 本機與 Linux CI 之 SHA-256 一致
+  const normalized = readFileSync(filepath, 'utf8').replace(/\r\n/g, '\n');
+  return createHash('sha256').update(normalized, 'utf8').digest('hex');
 }
 
 function readDataLines(filename) {
