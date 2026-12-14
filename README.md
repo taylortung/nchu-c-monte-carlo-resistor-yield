@@ -1,8 +1,9 @@
 # 電阻公差之三網目電路蒙地卡羅良率與成本最佳化
 
 **國立中興大學 計算機程式設計（2026 Fall）期末專題**  
-- **作者**：taylortung（國立中興大學 電機資訊學院）  
+- **作者**：taylortung（國立中興大學 電機資訊學院｜公開作品集匿名代稱，無個人隱私資料）  
 - **開發環境**：C 語言（Dev-C++ / MinGW GCC，相容 `gnu89`／`C99`／`C11`）＋ Gnuplot  
+- **線上互動模擬驗證網站（Live Demo）**：👉 **[https://taylortung.github.io/nchu-c-monte-carlo-resistor-yield/](https://taylortung.github.io/nchu-c-monte-carlo-resistor-yield/)**（免安裝，瀏覽器 1:1 重現 Windows MinGW 30-bit LCG 引擎並互動探索 243 組合柏拉圖、固定成本 `F` 解析下包絡與 32 頂點證明）
 
 ---
 
@@ -30,6 +31,7 @@
 | `plot_histogram.plt` / `plot_convergence.plt` / `plot_scatter.plt` / `plot_pareto.plt` | 由 C 程式自動產生之 4 份 Gnuplot 互動檢視腳本 |
 | `fig1_histogram.png` ～ `fig4_pareto.png` | 4 張實繪分析圖（分佈、對數收斂、R3 散佈、243 組合柏拉圖） |
 | `*.dat` | 程式輸出之模擬數據檔（共 14 份：`pareto_all.dat`、`pareto_front.dat`、`pareto_best_total.dat`、`pareto_best95.dat`、`pareto_thresholds.dat`、`hist_tol1.dat`、`hist_hybrid.dat`、`hist_tol5.dat`、`hist_tol10.dat`、`spec_bounds.dat`、`yield_conv.dat`、`scatter_pass.dat`、`scatter_fail.dat`、`scatter_spec.dat`） |
+| `web/` | 線上互動模擬驗證層（純前端靜態網頁＋Web Worker，由 `.github/workflows/deploy-pages.yml` 自動部署至 GitHub Pages） |
 
 ---
 

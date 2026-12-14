@@ -1,0 +1,33 @@
+{
+  "name": "nchu-c-monte-carlo-resistor-yield-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "baseline": "node scripts/generate-baseline.mjs",
+    "baseline:check": "node scripts/generate-baseline.mjs --check",
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:parity": "RUN_FULL_PARITY=1 vitest run src/engine/__tests__/parity.test.ts",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "check:pii": "node scripts/check-pii-and-paths.mjs"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zustand": "^5.0.3"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.1.4"
+  }
+}

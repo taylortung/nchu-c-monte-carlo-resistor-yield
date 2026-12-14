@@ -1,0 +1,6513 @@
+{
+  "schemaVersion": 1,
+  "cSourceCommit": "e53631eb7d4d8fbdd11fe96bcfcac3cc266af21c",
+  "seed": 202612,
+  "sweepTrials": 50000,
+  "deepTrials": 200000,
+  "ternaryEncoding": "R1=digit0(LSB) .. R5=digit4(MSB); 0=10%, 1=5%, 2=1%",
+  "nominalCircuit": {
+    "rNom": [
+      100,
+      220,
+      330,
+      150,
+      100
+    ],
+    "v1": 12,
+    "v2": 5,
+    "specTolPct": 3,
+    "fixedCost": 20,
+    "gradeTol": [
+      10,
+      5,
+      1
+    ],
+    "gradePrice": [
+      0.3,
+      0.5,
+      1.5
+    ]
+  },
+  "first10Rand15": [
+    6324,
+    2554,
+    29002,
+    607,
+    20671,
+    7350,
+    8128,
+    32066,
+    7821,
+    1064
+  ],
+  "stage2StartRngStates": [
+    957796820,
+    1597309524,
+    1515729620,
+    2625659732
+  ],
+  "sourceDatHashes": {
+    "pareto_all.dat": "1d98e863b04f3f746e7d0ae9c5d15f473fa3442a0a6396517311e8d7e8c494fb",
+    "pareto_front.dat": "36c4e86df9096015f0e45ab44671b5815b7666a58ac43556334709a6ba49d542",
+    "pareto_best_total.dat": "b1f0a810e7af3327b09ee25e99c2f630f4b59dedbcd27e6b39b14d00a983eb02",
+    "pareto_best95.dat": "b1c8ae108f33e769bf8e49203152edd9167d727526f25ed34c3321d31cffef13",
+    "pareto_thresholds.dat": "f73a2efa4a12bfa4e57ae1def49f0a9cccc7a77de4bae5cb38dcab40bc794760",
+    "hist_tol1.dat": "ca82a38112160a4100f9da8210f9a1696cb26e7525b685c04520108cf4aab97e",
+    "hist_hybrid.dat": "358468f7ebbf8d4f7f231f782c91ba37c836fe32a468bbfa8a14b97c9c2714bb",
+    "hist_tol5.dat": "7177ea412b1fe0f2c0ad804198ee8043b6be0210d4b5855cbbed5fd672345369",
+    "hist_tol10.dat": "84391aa8a6b815de735cce5f2491146967379db105e6cf4b075ffc62d9c7000d",
+    "spec_bounds.dat": "289ec6e2d0d91f587b186c4dff6c79c9dca0c3648a4e066c91e781f8410dbe0b",
+    "yield_conv.dat": "51f7cb86aad23dec97c32b653fa69869a8559e861645d5dd055a2e17c996633d",
+    "scatter_pass.dat": "6bc49e9629d4a719ec0d662881123992879e3591284f82fa0124543a849eca43",
+    "scatter_fail.dat": "e08e580c0e1913436beaa5703d4ce4d69aed752f8809526fcbf9f3e2e1522712",
+    "scatter_spec.dat": "826cc52cdb1f2f6e5655dd905a7b2724a4dd182ec67988c8f019cb35ef0a660c"
+  },
+  "paretoFrontIndices": [
+    0,
+    9,
+    10,
+    13,
+    40,
+    121,
+    22,
+    49,
+    130,
+    23,
+    50,
+    131,
+    53,
+    134,
+    80,
+    161
+  ],
+  "paretoAll": [
+    {
+      "index": 0,
+      "grades": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "label": "10/10/10/10/10",
+      "bom": 1.5,
+      "yieldPct": 35.23,
+      "passCount": 17615,
+      "effTotal": 61.0275
+    },
+    {
+      "index": 1,
+      "grades": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "label": "5/10/10/10/10",
+      "bom": 1.7,
+      "yieldPct": 39.154,
+      "passCount": 19577,
+      "effTotal": 55.4222
+    },
+    {
+      "index": 2,
+      "grades": [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "label": "1/10/10/10/10",
+      "bom": 2.7,
+      "yieldPct": 39.644,
+      "passCount": 19822,
+      "effTotal": 57.2596
+    },
+    {
+      "index": 3,
+      "grades": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "label": "10/5/10/10/10",
+      "bom": 1.7,
+      "yieldPct": 37.356,
+      "passCount": 18678,
+      "effTotal": 58.0897
+    },
+    {
+      "index": 4,
+      "grades": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "label": "5/5/10/10/10",
+      "bom": 1.9,
+      "yieldPct": 40.806,
+      "passCount": 20403,
+      "effTotal": 53.6686
+    },
+    {
+      "index": 5,
+      "grades": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "label": "1/5/10/10/10",
+      "bom": 2.9,
+      "yieldPct": 41.66,
+      "passCount": 20830,
+      "effTotal": 54.9688
+    },
+    {
+      "index": 6,
+      "grades": [
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "label": "10/1/10/10/10",
+      "bom": 2.7,
+      "yieldPct": 38.206,
+      "passCount": 19103,
+      "effTotal": 59.4148
+    },
+    {
+      "index": 7,
+      "grades": [
+        1,
+        2,
+        0,
+        0,
+        0
+      ],
+      "label": "5/1/10/10/10",
+      "bom": 2.9,
+      "yieldPct": 41.314,
+      "passCount": 20657,
+      "effTotal": 55.4292
+    },
+    {
+      "index": 8,
+      "grades": [
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "label": "1/1/10/10/10",
+      "bom": 3.9,
+      "yieldPct": 41.52,
+      "passCount": 20760,
+      "effTotal": 57.5626
+    },
+    {
+      "index": 9,
+      "grades": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "label": "10/10/5/10/10",
+      "bom": 1.7,
+      "yieldPct": 42.144,
+      "passCount": 21072,
+      "effTotal": 51.4901
+    },
+    {
+      "index": 10,
+      "grades": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "label": "5/10/5/10/10",
+      "bom": 1.9,
+      "yieldPct": 51.196,
+      "passCount": 25598,
+      "effTotal": 42.7768
+    },
+    {
+      "index": 11,
+      "grades": [
+        2,
+        0,
+        1,
+        0,
+        0
+      ],
+      "label": "1/10/5/10/10",
+      "bom": 2.9,
+      "yieldPct": 54.784,
+      "passCount": 27392,
+      "effTotal": 41.8005
+    },
+    {
+      "index": 12,
+      "grades": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "label": "10/5/5/10/10",
+      "bom": 1.9,
+      "yieldPct": 45.656,
+      "passCount": 22828,
+      "effTotal": 47.9674
+    },
+    {
+      "index": 13,
+      "grades": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "label": "5/5/5/10/10",
+      "bom": 2.1,
+      "yieldPct": 59.866,
+      "passCount": 29933,
+      "effTotal": 36.9158
+    },
+    {
+      "index": 14,
+      "grades": [
+        2,
+        1,
+        1,
+        0,
+        0
+      ],
+      "label": "1/5/5/10/10",
+      "bom": 3.1,
+      "yieldPct": 65.222,
+      "passCount": 32611,
+      "effTotal": 35.4175
+    },
+    {
+      "index": 15,
+      "grades": [
+        0,
+        2,
+        1,
+        0,
+        0
+      ],
+      "label": "10/1/5/10/10",
+      "bom": 2.9,
+      "yieldPct": 47.136,
+      "passCount": 23568,
+      "effTotal": 48.5828
+    },
+    {
+      "index": 16,
+      "grades": [
+        1,
+        2,
+        1,
+        0,
+        0
+      ],
+      "label": "5/1/5/10/10",
+      "bom": 3.1,
+      "yieldPct": 62.78,
+      "passCount": 31390,
+      "effTotal": 36.7952
+    },
+    {
+      "index": 17,
+      "grades": [
+        2,
+        2,
+        1,
+        0,
+        0
+      ],
+      "label": "1/1/5/10/10",
+      "bom": 4.1,
+      "yieldPct": 68.464,
+      "passCount": 34232,
+      "effTotal": 35.201
+    },
+    {
+      "index": 18,
+      "grades": [
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "label": "10/10/1/10/10",
+      "bom": 2.7,
+      "yieldPct": 45.088,
+      "passCount": 22544,
+      "effTotal": 50.346
+    },
+    {
+      "index": 19,
+      "grades": [
+        1,
+        0,
+        2,
+        0,
+        0
+      ],
+      "label": "5/10/1/10/10",
+      "bom": 2.9,
+      "yieldPct": 56.918,
+      "passCount": 28459,
+      "effTotal": 40.2333
+    },
+    {
+      "index": 20,
+      "grades": [
+        2,
+        0,
+        2,
+        0,
+        0
+      ],
+      "label": "1/10/1/10/10",
+      "bom": 3.9,
+      "yieldPct": 61.364,
+      "passCount": 30682,
+      "effTotal": 38.9479
+    },
+    {
+      "index": 21,
+      "grades": [
+        0,
+        1,
+        2,
+        0,
+        0
+      ],
+      "label": "10/5/1/10/10",
+      "bom": 2.9,
+      "yieldPct": 48.732,
+      "passCount": 24366,
+      "effTotal": 46.9917
+    },
+    {
+      "index": 22,
+      "grades": [
+        1,
+        1,
+        2,
+        0,
+        0
+      ],
+      "label": "5/5/1/10/10",
+      "bom": 3.1,
+      "yieldPct": 69.424,
+      "passCount": 34712,
+      "effTotal": 33.2738
+    },
+    {
+      "index": 23,
+      "grades": [
+        2,
+        1,
+        2,
+        0,
+        0
+      ],
+      "label": "1/5/1/10/10",
+      "bom": 4.1,
+      "yieldPct": 79.014,
+      "passCount": 39507,
+      "effTotal": 30.5009
+    },
+    {
+      "index": 24,
+      "grades": [
+        0,
+        2,
+        2,
+        0,
+        0
+      ],
+      "label": "10/1/1/10/10",
+      "bom": 3.9,
+      "yieldPct": 49.544,
+      "passCount": 24772,
+      "effTotal": 48.2399
+    },
+    {
+      "index": 25,
+      "grades": [
+        1,
+        2,
+        2,
+        0,
+        0
+      ],
+      "label": "5/1/1/10/10",
+      "bom": 4.1,
+      "yieldPct": 73.9,
+      "passCount": 36950,
+      "effTotal": 32.6116
+    },
+    {
+      "index": 26,
+      "grades": [
+        2,
+        2,
+        2,
+        0,
+        0
+      ],
+      "label": "1/1/1/10/10",
+      "bom": 5.1,
+      "yieldPct": 87.652,
+      "passCount": 43826,
+      "effTotal": 28.636
+    },
+    {
+      "index": 27,
+      "grades": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "label": "10/10/10/5/10",
+      "bom": 1.7,
+      "yieldPct": 36.09,
+      "passCount": 18045,
+      "effTotal": 60.1275
+    },
+    {
+      "index": 28,
+      "grades": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "label": "5/10/10/5/10",
+      "bom": 1.9,
+      "yieldPct": 39.83,
+      "passCount": 19915,
+      "effTotal": 54.9837
+    },
+    {
+      "index": 29,
+      "grades": [
+        2,
+        0,
+        0,
+        1,
+        0
+      ],
+      "label": "1/10/10/5/10",
+      "bom": 2.9,
+      "yieldPct": 40.848,
+      "passCount": 20424,
+      "effTotal": 56.0615
+    },
+    {
+      "index": 30,
+      "grades": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "label": "10/5/10/5/10",
+      "bom": 1.9,
+      "yieldPct": 38.426,
+      "passCount": 19213,
+      "effTotal": 56.9927
+    },
+    {
+      "index": 31,
+      "grades": [
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "label": "5/5/10/5/10",
+      "bom": 2.1,
+      "yieldPct": 41.344,
+      "passCount": 20672,
+      "effTotal": 53.4539
+    },
+    {
+      "index": 32,
+      "grades": [
+        2,
+        1,
+        0,
+        1,
+        0
+      ],
+      "label": "1/5/10/5/10",
+      "bom": 3.1,
+      "yieldPct": 41.976,
+      "passCount": 20988,
+      "effTotal": 55.0314
+    },
+    {
+      "index": 33,
+      "grades": [
+        0,
+        2,
+        0,
+        1,
+        0
+      ],
+      "label": "10/1/10/5/10",
+      "bom": 2.9,
+      "yieldPct": 39.448,
+      "passCount": 19724,
+      "effTotal": 58.0511
+    },
+    {
+      "index": 34,
+      "grades": [
+        1,
+        2,
+        0,
+        1,
+        0
+      ],
+      "label": "5/1/10/5/10",
+      "bom": 3.1,
+      "yieldPct": 41.636,
+      "passCount": 20818,
+      "effTotal": 55.4808
+    },
+    {
+      "index": 35,
+      "grades": [
+        2,
+        2,
+        0,
+        1,
+        0
+      ],
+      "label": "1/1/10/5/10",
+      "bom": 4.1,
+      "yieldPct": 41.128,
+      "passCount": 20564,
+      "effTotal": 58.5975
+    },
+    {
+      "index": 36,
+      "grades": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "label": "10/10/5/5/10",
+      "bom": 1.9,
+      "yieldPct": 43.706,
+      "passCount": 21853,
+      "effTotal": 50.1075
+    },
+    {
+      "index": 37,
+      "grades": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "label": "5/10/5/5/10",
+      "bom": 2.1,
+      "yieldPct": 53.842,
+      "passCount": 26921,
+      "effTotal": 41.046
+    },
+    {
+      "index": 38,
+      "grades": [
+        2,
+        0,
+        1,
+        1,
+        0
+      ],
+      "label": "1/10/5/5/10",
+      "bom": 3.1,
+      "yieldPct": 57.974,
+      "passCount": 28987,
+      "effTotal": 39.8454
+    },
+    {
+      "index": 39,
+      "grades": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "label": "10/5/5/5/10",
+      "bom": 2.1,
+      "yieldPct": 47.302,
+      "passCount": 23651,
+      "effTotal": 46.7211
+    },
+    {
+      "index": 40,
+      "grades": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "label": "5/5/5/5/10",
+      "bom": 2.3,
+      "yieldPct": 63.264,
+      "passCount": 31632,
+      "effTotal": 35.2491
+    },
+    {
+      "index": 41,
+      "grades": [
+        2,
+        1,
+        1,
+        1,
+        0
+      ],
+      "label": "1/5/5/5/10",
+      "bom": 3.3,
+      "yieldPct": 70.34,
+      "passCount": 35170,
+      "effTotal": 33.1248
+    },
+    {
+      "index": 42,
+      "grades": [
+        0,
+        2,
+        1,
+        1,
+        0
+      ],
+      "label": "10/1/5/5/10",
+      "bom": 3.1,
+      "yieldPct": 48.748,
+      "passCount": 24374,
+      "effTotal": 47.3866
+    },
+    {
+      "index": 43,
+      "grades": [
+        1,
+        2,
+        1,
+        1,
+        0
+      ],
+      "label": "5/1/5/5/10",
+      "bom": 3.3,
+      "yieldPct": 66.96,
+      "passCount": 33480,
+      "effTotal": 34.7969
+    },
+    {
+      "index": 44,
+      "grades": [
+        2,
+        2,
+        1,
+        1,
+        0
+      ],
+      "label": "1/1/5/5/10",
+      "bom": 4.3,
+      "yieldPct": 76.112,
+      "passCount": 38056,
+      "effTotal": 31.9266
+    },
+    {
+      "index": 45,
+      "grades": [
+        0,
+        0,
+        2,
+        1,
+        0
+      ],
+      "label": "10/10/1/5/10",
+      "bom": 2.9,
+      "yieldPct": 47.008,
+      "passCount": 23504,
+      "effTotal": 48.7151
+    },
+    {
+      "index": 46,
+      "grades": [
+        1,
+        0,
+        2,
+        1,
+        0
+      ],
+      "label": "5/10/1/5/10",
+      "bom": 3.1,
+      "yieldPct": 60.254,
+      "passCount": 30127,
+      "effTotal": 38.3377
+    },
+    {
+      "index": 47,
+      "grades": [
+        2,
+        0,
+        2,
+        1,
+        0
+      ],
+      "label": "1/10/1/5/10",
+      "bom": 4.1,
+      "yieldPct": 65.418,
+      "passCount": 32709,
+      "effTotal": 36.84
+    },
+    {
+      "index": 48,
+      "grades": [
+        0,
+        1,
+        2,
+        1,
+        0
+      ],
+      "label": "10/5/1/5/10",
+      "bom": 3.1,
+      "yieldPct": 49.988,
+      "passCount": 24994,
+      "effTotal": 46.2111
+    },
+    {
+      "index": 49,
+      "grades": [
+        1,
+        1,
+        2,
+        1,
+        0
+      ],
+      "label": "5/5/1/5/10",
+      "bom": 3.3,
+      "yieldPct": 75.582,
+      "passCount": 37791,
+      "effTotal": 30.8274
+    },
+    {
+      "index": 50,
+      "grades": [
+        2,
+        1,
+        2,
+        1,
+        0
+      ],
+      "label": "1/5/1/5/10",
+      "bom": 4.3,
+      "yieldPct": 89.706,
+      "passCount": 44853,
+      "effTotal": 27.0885
+    },
+    {
+      "index": 51,
+      "grades": [
+        0,
+        2,
+        2,
+        1,
+        0
+      ],
+      "label": "10/1/1/5/10",
+      "bom": 4.1,
+      "yieldPct": 50.532,
+      "passCount": 25266,
+      "effTotal": 47.6926
+    },
+    {
+      "index": 52,
+      "grades": [
+        1,
+        2,
+        2,
+        1,
+        0
+      ],
+      "label": "5/1/1/5/10",
+      "bom": 4.3,
+      "yieldPct": 82.736,
+      "passCount": 41368,
+      "effTotal": 29.3705
+    },
+    {
+      "index": 53,
+      "grades": [
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "label": "1/1/1/5/10",
+      "bom": 5.3,
+      "yieldPct": 98.428,
+      "passCount": 49214,
+      "effTotal": 25.7041
+    },
+    {
+      "index": 54,
+      "grades": [
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      "label": "10/10/10/1/10",
+      "bom": 2.7,
+      "yieldPct": 36.402,
+      "passCount": 18201,
+      "effTotal": 62.3592
+    },
+    {
+      "index": 55,
+      "grades": [
+        1,
+        0,
+        0,
+        2,
+        0
+      ],
+      "label": "5/10/10/1/10",
+      "bom": 2.9,
+      "yieldPct": 40.06,
+      "passCount": 20030,
+      "effTotal": 57.1643
+    },
+    {
+      "index": 56,
+      "grades": [
+        2,
+        0,
+        0,
+        2,
+        0
+      ],
+      "label": "1/10/10/1/10",
+      "bom": 3.9,
+      "yieldPct": 40.86,
+      "passCount": 20430,
+      "effTotal": 58.4924
+    },
+    {
+      "index": 57,
+      "grades": [
+        0,
+        1,
+        0,
+        2,
+        0
+      ],
+      "label": "10/5/10/1/10",
+      "bom": 2.9,
+      "yieldPct": 38.656,
+      "passCount": 19328,
+      "effTotal": 59.2405
+    },
+    {
+      "index": 58,
+      "grades": [
+        1,
+        1,
+        0,
+        2,
+        0
+      ],
+      "label": "5/5/10/1/10",
+      "bom": 3.1,
+      "yieldPct": 41.658,
+      "passCount": 20829,
+      "effTotal": 55.4515
+    },
+    {
+      "index": 59,
+      "grades": [
+        2,
+        1,
+        0,
+        2,
+        0
+      ],
+      "label": "1/5/10/1/10",
+      "bom": 4.1,
+      "yieldPct": 41.874,
+      "passCount": 20937,
+      "effTotal": 57.5536
+    },
+    {
+      "index": 60,
+      "grades": [
+        0,
+        2,
+        0,
+        2,
+        0
+      ],
+      "label": "10/1/10/1/10",
+      "bom": 3.9,
+      "yieldPct": 39.644,
+      "passCount": 19822,
+      "effTotal": 60.2866
+    },
+    {
+      "index": 61,
+      "grades": [
+        1,
+        2,
+        0,
+        2,
+        0
+      ],
+      "label": "5/1/10/1/10",
+      "bom": 4.1,
+      "yieldPct": 41.816,
+      "passCount": 20908,
+      "effTotal": 57.6334
+    },
+    {
+      "index": 62,
+      "grades": [
+        2,
+        2,
+        0,
+        2,
+        0
+      ],
+      "label": "1/1/10/1/10",
+      "bom": 5.1,
+      "yieldPct": 40.994,
+      "passCount": 20497,
+      "effTotal": 61.2285
+    },
+    {
+      "index": 63,
+      "grades": [
+        0,
+        0,
+        1,
+        2,
+        0
+      ],
+      "label": "10/10/5/1/10",
+      "bom": 2.9,
+      "yieldPct": 43.826,
+      "passCount": 21913,
+      "effTotal": 52.2521
+    },
+    {
+      "index": 64,
+      "grades": [
+        1,
+        0,
+        1,
+        2,
+        0
+      ],
+      "label": "5/10/5/1/10",
+      "bom": 3.1,
+      "yieldPct": 54.524,
+      "passCount": 27262,
+      "effTotal": 42.3667
+    },
+    {
+      "index": 65,
+      "grades": [
+        2,
+        0,
+        1,
+        2,
+        0
+      ],
+      "label": "1/10/5/1/10",
+      "bom": 4.1,
+      "yieldPct": 58.6,
+      "passCount": 29300,
+      "effTotal": 41.1263
+    },
+    {
+      "index": 66,
+      "grades": [
+        0,
+        1,
+        1,
+        2,
+        0
+      ],
+      "label": "10/5/5/1/10",
+      "bom": 3.1,
+      "yieldPct": 47.966,
+      "passCount": 23983,
+      "effTotal": 48.1591
+    },
+    {
+      "index": 67,
+      "grades": [
+        1,
+        1,
+        1,
+        2,
+        0
+      ],
+      "label": "5/5/5/1/10",
+      "bom": 3.3,
+      "yieldPct": 64.768,
+      "passCount": 32384,
+      "effTotal": 35.9746
+    },
+    {
+      "index": 68,
+      "grades": [
+        2,
+        1,
+        1,
+        2,
+        0
+      ],
+      "label": "1/5/5/1/10",
+      "bom": 4.3,
+      "yieldPct": 72.55,
+      "passCount": 36275,
+      "effTotal": 33.4941
+    },
+    {
+      "index": 69,
+      "grades": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "label": "10/1/5/1/10",
+      "bom": 4.1,
+      "yieldPct": 49.012,
+      "passCount": 24506,
+      "effTotal": 49.1716
+    },
+    {
+      "index": 70,
+      "grades": [
+        1,
+        2,
+        1,
+        2,
+        0
+      ],
+      "label": "5/1/5/1/10",
+      "bom": 4.3,
+      "yieldPct": 68.2,
+      "passCount": 34100,
+      "effTotal": 35.6305
+    },
+    {
+      "index": 71,
+      "grades": [
+        2,
+        2,
+        1,
+        2,
+        0
+      ],
+      "label": "1/1/5/1/10",
+      "bom": 5.3,
+      "yieldPct": 78.582,
+      "passCount": 39291,
+      "effTotal": 32.1957
+    },
+    {
+      "index": 72,
+      "grades": [
+        0,
+        0,
+        2,
+        2,
+        0
+      ],
+      "label": "10/10/1/1/10",
+      "bom": 3.9,
+      "yieldPct": 47.618,
+      "passCount": 23809,
+      "effTotal": 50.1911
+    },
+    {
+      "index": 73,
+      "grades": [
+        1,
+        0,
+        2,
+        2,
+        0
+      ],
+      "label": "5/10/1/1/10",
+      "bom": 4.1,
+      "yieldPct": 61.098,
+      "passCount": 30549,
+      "effTotal": 39.4448
+    },
+    {
+      "index": 74,
+      "grades": [
+        2,
+        0,
+        2,
+        2,
+        0
+      ],
+      "label": "1/10/1/1/10",
+      "bom": 5.1,
+      "yieldPct": 67.092,
+      "passCount": 33546,
+      "effTotal": 37.4113
+    },
+    {
+      "index": 75,
+      "grades": [
+        0,
+        1,
+        2,
+        2,
+        0
+      ],
+      "label": "10/5/1/1/10",
+      "bom": 4.1,
+      "yieldPct": 50.124,
+      "passCount": 25062,
+      "effTotal": 48.0808
+    },
+    {
+      "index": 76,
+      "grades": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "label": "5/5/1/1/10",
+      "bom": 4.3,
+      "yieldPct": 78.356,
+      "passCount": 39178,
+      "effTotal": 31.0123
+    },
+    {
+      "index": 77,
+      "grades": [
+        2,
+        1,
+        2,
+        2,
+        0
+      ],
+      "label": "1/5/1/1/10",
+      "bom": 5.3,
+      "yieldPct": 93.666,
+      "passCount": 46833,
+      "effTotal": 27.0109
+    },
+    {
+      "index": 78,
+      "grades": [
+        0,
+        2,
+        2,
+        2,
+        0
+      ],
+      "label": "10/1/1/1/10",
+      "bom": 5.1,
+      "yieldPct": 50.61,
+      "passCount": 25305,
+      "effTotal": 49.5949
+    },
+    {
+      "index": 79,
+      "grades": [
+        1,
+        2,
+        2,
+        2,
+        0
+      ],
+      "label": "5/1/1/1/10",
+      "bom": 5.3,
+      "yieldPct": 86.54,
+      "passCount": 43270,
+      "effTotal": 29.235
+    },
+    {
+      "index": 80,
+      "grades": [
+        2,
+        2,
+        2,
+        2,
+        0
+      ],
+      "label": "1/1/1/1/10",
+      "bom": 6.3,
+      "yieldPct": 99.96,
+      "passCount": 49980,
+      "effTotal": 26.3105
+    },
+    {
+      "index": 81,
+      "grades": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "label": "10/10/10/10/5",
+      "bom": 1.7,
+      "yieldPct": 35.778,
+      "passCount": 17889,
+      "effTotal": 60.6518
+    },
+    {
+      "index": 82,
+      "grades": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "label": "5/10/10/10/5",
+      "bom": 1.9,
+      "yieldPct": 39.002,
+      "passCount": 19501,
+      "effTotal": 56.151
+    },
+    {
+      "index": 83,
+      "grades": [
+        2,
+        0,
+        0,
+        0,
+        1
+      ],
+      "label": "1/10/10/10/5",
+      "bom": 2.9,
+      "yieldPct": 39.91,
+      "passCount": 19955,
+      "effTotal": 57.3791
+    },
+    {
+      "index": 84,
+      "grades": [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "label": "10/5/10/10/5",
+      "bom": 1.9,
+      "yieldPct": 37.512,
+      "passCount": 18756,
+      "effTotal": 58.3813
+    },
+    {
+      "index": 85,
+      "grades": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "label": "5/5/10/10/5",
+      "bom": 2.1,
+      "yieldPct": 40.604,
+      "passCount": 20302,
+      "effTotal": 54.4281
+    },
+    {
+      "index": 86,
+      "grades": [
+        2,
+        1,
+        0,
+        0,
+        1
+      ],
+      "label": "1/5/10/10/5",
+      "bom": 3.1,
+      "yieldPct": 41.732,
+      "passCount": 20866,
+      "effTotal": 55.3532
+    },
+    {
+      "index": 87,
+      "grades": [
+        0,
+        2,
+        0,
+        0,
+        1
+      ],
+      "label": "10/1/10/10/5",
+      "bom": 2.9,
+      "yieldPct": 38.462,
+      "passCount": 19231,
+      "effTotal": 59.5393
+    },
+    {
+      "index": 88,
+      "grades": [
+        1,
+        2,
+        0,
+        0,
+        1
+      ],
+      "label": "5/1/10/10/5",
+      "bom": 3.1,
+      "yieldPct": 41.4,
+      "passCount": 20700,
+      "effTotal": 55.7971
+    },
+    {
+      "index": 89,
+      "grades": [
+        2,
+        2,
+        0,
+        0,
+        1
+      ],
+      "label": "1/1/10/10/5",
+      "bom": 4.1,
+      "yieldPct": 41.488,
+      "passCount": 20744,
+      "effTotal": 58.0891
+    },
+    {
+      "index": 90,
+      "grades": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "label": "10/10/5/10/5",
+      "bom": 1.9,
+      "yieldPct": 42.886,
+      "passCount": 21443,
+      "effTotal": 51.0656
+    },
+    {
+      "index": 91,
+      "grades": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "label": "5/10/5/10/5",
+      "bom": 2.1,
+      "yieldPct": 52.578,
+      "passCount": 26289,
+      "effTotal": 42.0328
+    },
+    {
+      "index": 92,
+      "grades": [
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      "label": "1/10/5/10/5",
+      "bom": 3.1,
+      "yieldPct": 55.898,
+      "passCount": 27949,
+      "effTotal": 41.3253
+    },
+    {
+      "index": 93,
+      "grades": [
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "label": "10/5/5/10/5",
+      "bom": 2.1,
+      "yieldPct": 46.042,
+      "passCount": 23021,
+      "effTotal": 47.9997
+    },
+    {
+      "index": 94,
+      "grades": [
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "label": "5/5/5/10/5",
+      "bom": 2.3,
+      "yieldPct": 60.446,
+      "passCount": 30223,
+      "effTotal": 36.8924
+    },
+    {
+      "index": 95,
+      "grades": [
+        2,
+        1,
+        1,
+        0,
+        1
+      ],
+      "label": "1/5/5/10/5",
+      "bom": 3.3,
+      "yieldPct": 66.49,
+      "passCount": 33245,
+      "effTotal": 35.0429
+    },
+    {
+      "index": 96,
+      "grades": [
+        0,
+        2,
+        1,
+        0,
+        1
+      ],
+      "label": "10/1/5/10/5",
+      "bom": 3.1,
+      "yieldPct": 47.218,
+      "passCount": 23609,
+      "effTotal": 48.922
+    },
+    {
+      "index": 97,
+      "grades": [
+        1,
+        2,
+        1,
+        0,
+        1
+      ],
+      "label": "5/1/5/10/5",
+      "bom": 3.3,
+      "yieldPct": 63.81,
+      "passCount": 31905,
+      "effTotal": 36.5147
+    },
+    {
+      "index": 98,
+      "grades": [
+        2,
+        2,
+        1,
+        0,
+        1
+      ],
+      "label": "1/1/5/10/5",
+      "bom": 4.3,
+      "yieldPct": 70.728,
+      "passCount": 35364,
+      "effTotal": 34.357
+    },
+    {
+      "index": 99,
+      "grades": [
+        0,
+        0,
+        2,
+        0,
+        1
+      ],
+      "label": "10/10/1/10/5",
+      "bom": 2.9,
+      "yieldPct": 45.744,
+      "passCount": 22872,
+      "effTotal": 50.0612
+    },
+    {
+      "index": 100,
+      "grades": [
+        1,
+        0,
+        2,
+        0,
+        1
+      ],
+      "label": "5/10/1/10/5",
+      "bom": 3.1,
+      "yieldPct": 57.588,
+      "passCount": 28794,
+      "effTotal": 40.1125
+    },
+    {
+      "index": 101,
+      "grades": [
+        2,
+        0,
+        2,
+        0,
+        1
+      ],
+      "label": "1/10/1/10/5",
+      "bom": 4.1,
+      "yieldPct": 62.822,
+      "passCount": 31411,
+      "effTotal": 38.3624
+    },
+    {
+      "index": 102,
+      "grades": [
+        0,
+        1,
+        2,
+        0,
+        1
+      ],
+      "label": "10/5/1/10/5",
+      "bom": 3.1,
+      "yieldPct": 48.804,
+      "passCount": 24402,
+      "effTotal": 47.3322
+    },
+    {
+      "index": 103,
+      "grades": [
+        1,
+        1,
+        2,
+        0,
+        1
+      ],
+      "label": "5/5/1/10/5",
+      "bom": 3.3,
+      "yieldPct": 70.684,
+      "passCount": 35342,
+      "effTotal": 32.9636
+    },
+    {
+      "index": 104,
+      "grades": [
+        2,
+        1,
+        2,
+        0,
+        1
+      ],
+      "label": "1/5/1/10/5",
+      "bom": 4.3,
+      "yieldPct": 81.6,
+      "passCount": 40800,
+      "effTotal": 29.7794
+    },
+    {
+      "index": 105,
+      "grades": [
+        0,
+        2,
+        2,
+        0,
+        1
+      ],
+      "label": "10/1/1/10/5",
+      "bom": 4.1,
+      "yieldPct": 50.354,
+      "passCount": 25177,
+      "effTotal": 47.8611
+    },
+    {
+      "index": 106,
+      "grades": [
+        1,
+        2,
+        2,
+        0,
+        1
+      ],
+      "label": "5/1/1/10/5",
+      "bom": 4.3,
+      "yieldPct": 75.512,
+      "passCount": 37756,
+      "effTotal": 32.1803
+    },
+    {
+      "index": 107,
+      "grades": [
+        2,
+        2,
+        2,
+        0,
+        1
+      ],
+      "label": "1/1/1/10/5",
+      "bom": 5.3,
+      "yieldPct": 92.244,
+      "passCount": 46122,
+      "effTotal": 27.4273
+    },
+    {
+      "index": 108,
+      "grades": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "label": "10/10/10/5/5",
+      "bom": 1.9,
+      "yieldPct": 36.116,
+      "passCount": 18058,
+      "effTotal": 60.6379
+    },
+    {
+      "index": 109,
+      "grades": [
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "label": "5/10/10/5/5",
+      "bom": 2.1,
+      "yieldPct": 39.762,
+      "passCount": 19881,
+      "effTotal": 55.5807
+    },
+    {
+      "index": 110,
+      "grades": [
+        2,
+        0,
+        0,
+        1,
+        1
+      ],
+      "label": "1/10/10/5/5",
+      "bom": 3.1,
+      "yieldPct": 41.32,
+      "passCount": 20660,
+      "effTotal": 55.9051
+    },
+    {
+      "index": 111,
+      "grades": [
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "label": "10/5/10/5/5",
+      "bom": 2.1,
+      "yieldPct": 38.748,
+      "passCount": 19374,
+      "effTotal": 57.0352
+    },
+    {
+      "index": 112,
+      "grades": [
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "label": "5/5/10/5/5",
+      "bom": 2.3,
+      "yieldPct": 41.562,
+      "passCount": 20781,
+      "effTotal": 53.6548
+    },
+    {
+      "index": 113,
+      "grades": [
+        2,
+        1,
+        0,
+        1,
+        1
+      ],
+      "label": "1/5/10/5/5",
+      "bom": 3.3,
+      "yieldPct": 41.708,
+      "passCount": 20854,
+      "effTotal": 55.8646
+    },
+    {
+      "index": 114,
+      "grades": [
+        0,
+        2,
+        0,
+        1,
+        1
+      ],
+      "label": "10/1/10/5/5",
+      "bom": 3.1,
+      "yieldPct": 39.55,
+      "passCount": 19775,
+      "effTotal": 58.4071
+    },
+    {
+      "index": 115,
+      "grades": [
+        1,
+        2,
+        0,
+        1,
+        1
+      ],
+      "label": "5/1/10/5/5",
+      "bom": 3.3,
+      "yieldPct": 41.918,
+      "passCount": 20959,
+      "effTotal": 55.5847
+    },
+    {
+      "index": 116,
+      "grades": [
+        2,
+        2,
+        0,
+        1,
+        1
+      ],
+      "label": "1/1/10/5/5",
+      "bom": 4.3,
+      "yieldPct": 41.436,
+      "passCount": 20718,
+      "effTotal": 58.6447
+    },
+    {
+      "index": 117,
+      "grades": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "label": "10/10/5/5/5",
+      "bom": 2.1,
+      "yieldPct": 44.224,
+      "passCount": 22112,
+      "effTotal": 49.9729
+    },
+    {
+      "index": 118,
+      "grades": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "label": "5/10/5/5/5",
+      "bom": 2.3,
+      "yieldPct": 54.564,
+      "passCount": 27282,
+      "effTotal": 40.8694
+    },
+    {
+      "index": 119,
+      "grades": [
+        2,
+        0,
+        1,
+        1,
+        1
+      ],
+      "label": "1/10/5/5/5",
+      "bom": 3.3,
+      "yieldPct": 58.816,
+      "passCount": 29408,
+      "effTotal": 39.6151
+    },
+    {
+      "index": 120,
+      "grades": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "label": "10/5/5/5/5",
+      "bom": 2.3,
+      "yieldPct": 48.126,
+      "passCount": 24063,
+      "effTotal": 46.3367
+    },
+    {
+      "index": 121,
+      "grades": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "label": "5/5/5/5/5",
+      "bom": 2.5,
+      "yieldPct": 64.596,
+      "passCount": 32298,
+      "effTotal": 34.8319
+    },
+    {
+      "index": 122,
+      "grades": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "label": "1/5/5/5/5",
+      "bom": 3.5,
+      "yieldPct": 72.094,
+      "passCount": 36047,
+      "effTotal": 32.5963
+    },
+    {
+      "index": 123,
+      "grades": [
+        0,
+        2,
+        1,
+        1,
+        1
+      ],
+      "label": "10/1/5/5/5",
+      "bom": 3.3,
+      "yieldPct": 48.986,
+      "passCount": 24493,
+      "effTotal": 47.5646
+    },
+    {
+      "index": 124,
+      "grades": [
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "label": "5/1/5/5/5",
+      "bom": 3.5,
+      "yieldPct": 67.886,
+      "passCount": 33943,
+      "effTotal": 34.6169
+    },
+    {
+      "index": 125,
+      "grades": [
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "label": "1/1/5/5/5",
+      "bom": 4.5,
+      "yieldPct": 78.466,
+      "passCount": 39233,
+      "effTotal": 31.2237
+    },
+    {
+      "index": 126,
+      "grades": [
+        0,
+        0,
+        2,
+        1,
+        1
+      ],
+      "label": "10/10/1/5/5",
+      "bom": 3.1,
+      "yieldPct": 47.242,
+      "passCount": 23621,
+      "effTotal": 48.8972
+    },
+    {
+      "index": 127,
+      "grades": [
+        1,
+        0,
+        2,
+        1,
+        1
+      ],
+      "label": "5/10/1/5/5",
+      "bom": 3.3,
+      "yieldPct": 61.466,
+      "passCount": 30733,
+      "effTotal": 37.9071
+    },
+    {
+      "index": 128,
+      "grades": [
+        2,
+        0,
+        2,
+        1,
+        1
+      ],
+      "label": "1/10/1/5/5",
+      "bom": 4.3,
+      "yieldPct": 66.892,
+      "passCount": 33446,
+      "effTotal": 36.3272
+    },
+    {
+      "index": 129,
+      "grades": [
+        0,
+        1,
+        2,
+        1,
+        1
+      ],
+      "label": "10/5/1/5/5",
+      "bom": 3.3,
+      "yieldPct": 50.42,
+      "passCount": 25210,
+      "effTotal": 46.2118
+    },
+    {
+      "index": 130,
+      "grades": [
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "label": "5/5/1/5/5",
+      "bom": 3.5,
+      "yieldPct": 78.1,
+      "passCount": 39050,
+      "effTotal": 30.0896
+    },
+    {
+      "index": 131,
+      "grades": [
+        2,
+        1,
+        2,
+        1,
+        1
+      ],
+      "label": "1/5/1/5/5",
+      "bom": 4.5,
+      "yieldPct": 93.286,
+      "passCount": 46643,
+      "effTotal": 26.2633
+    },
+    {
+      "index": 132,
+      "grades": [
+        0,
+        2,
+        2,
+        1,
+        1
+      ],
+      "label": "10/1/1/5/5",
+      "bom": 4.3,
+      "yieldPct": 50.584,
+      "passCount": 25292,
+      "effTotal": 48.0389
+    },
+    {
+      "index": 133,
+      "grades": [
+        1,
+        2,
+        2,
+        1,
+        1
+      ],
+      "label": "5/1/1/5/5",
+      "bom": 4.5,
+      "yieldPct": 86.074,
+      "passCount": 43037,
+      "effTotal": 28.4639
+    },
+    {
+      "index": 134,
+      "grades": [
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "label": "1/1/1/5/5",
+      "bom": 5.5,
+      "yieldPct": 99.852,
+      "passCount": 49926,
+      "effTotal": 25.5378
+    },
+    {
+      "index": 135,
+      "grades": [
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "label": "10/10/10/1/5",
+      "bom": 2.9,
+      "yieldPct": 36.458,
+      "passCount": 18229,
+      "effTotal": 62.812
+    },
+    {
+      "index": 136,
+      "grades": [
+        1,
+        0,
+        0,
+        2,
+        1
+      ],
+      "label": "5/10/10/1/5",
+      "bom": 3.1,
+      "yieldPct": 40.464,
+      "passCount": 20232,
+      "effTotal": 57.0878
+    },
+    {
+      "index": 137,
+      "grades": [
+        2,
+        0,
+        0,
+        2,
+        1
+      ],
+      "label": "1/10/10/1/5",
+      "bom": 4.1,
+      "yieldPct": 41.4,
+      "passCount": 20700,
+      "effTotal": 58.2126
+    },
+    {
+      "index": 138,
+      "grades": [
+        0,
+        1,
+        0,
+        2,
+        1
+      ],
+      "label": "10/5/10/1/5",
+      "bom": 3.1,
+      "yieldPct": 38.626,
+      "passCount": 19313,
+      "effTotal": 59.8043
+    },
+    {
+      "index": 139,
+      "grades": [
+        1,
+        1,
+        0,
+        2,
+        1
+      ],
+      "label": "5/5/10/1/5",
+      "bom": 3.3,
+      "yieldPct": 41.358,
+      "passCount": 20679,
+      "effTotal": 56.3373
+    },
+    {
+      "index": 140,
+      "grades": [
+        2,
+        1,
+        0,
+        2,
+        1
+      ],
+      "label": "1/5/10/1/5",
+      "bom": 4.3,
+      "yieldPct": 41.676,
+      "passCount": 20838,
+      "effTotal": 58.3069
+    },
+    {
+      "index": 141,
+      "grades": [
+        0,
+        2,
+        0,
+        2,
+        1
+      ],
+      "label": "10/1/10/1/5",
+      "bom": 4.1,
+      "yieldPct": 39.902,
+      "passCount": 19951,
+      "effTotal": 60.398
+    },
+    {
+      "index": 142,
+      "grades": [
+        1,
+        2,
+        0,
+        2,
+        1
+      ],
+      "label": "5/1/10/1/5",
+      "bom": 4.3,
+      "yieldPct": 41.808,
+      "passCount": 20904,
+      "effTotal": 58.1228
+    },
+    {
+      "index": 143,
+      "grades": [
+        2,
+        2,
+        0,
+        2,
+        1
+      ],
+      "label": "1/1/10/1/5",
+      "bom": 5.3,
+      "yieldPct": 41.916,
+      "passCount": 20958,
+      "effTotal": 60.3588
+    },
+    {
+      "index": 144,
+      "grades": [
+        0,
+        0,
+        1,
+        2,
+        1
+      ],
+      "label": "10/10/5/1/5",
+      "bom": 3.1,
+      "yieldPct": 44.78,
+      "passCount": 22390,
+      "effTotal": 51.5855
+    },
+    {
+      "index": 145,
+      "grades": [
+        1,
+        0,
+        1,
+        2,
+        1
+      ],
+      "label": "5/10/5/1/5",
+      "bom": 3.3,
+      "yieldPct": 55.188,
+      "passCount": 27594,
+      "effTotal": 42.2193
+    },
+    {
+      "index": 146,
+      "grades": [
+        2,
+        0,
+        1,
+        2,
+        1
+      ],
+      "label": "1/10/5/1/5",
+      "bom": 4.3,
+      "yieldPct": 59.568,
+      "passCount": 29784,
+      "effTotal": 40.7937
+    },
+    {
+      "index": 147,
+      "grades": [
+        0,
+        1,
+        1,
+        2,
+        1
+      ],
+      "label": "10/5/5/1/5",
+      "bom": 3.3,
+      "yieldPct": 48.114,
+      "passCount": 24057,
+      "effTotal": 48.4267
+    },
+    {
+      "index": 148,
+      "grades": [
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "label": "5/5/5/1/5",
+      "bom": 3.5,
+      "yieldPct": 65.974,
+      "passCount": 32987,
+      "effTotal": 35.6201
+    },
+    {
+      "index": 149,
+      "grades": [
+        2,
+        1,
+        1,
+        2,
+        1
+      ],
+      "label": "1/5/5/1/5",
+      "bom": 4.5,
+      "yieldPct": 73.582,
+      "passCount": 36791,
+      "effTotal": 33.2962
+    },
+    {
+      "index": 150,
+      "grades": [
+        0,
+        2,
+        1,
+        2,
+        1
+      ],
+      "label": "10/1/5/1/5",
+      "bom": 4.3,
+      "yieldPct": 50.04,
+      "passCount": 25020,
+      "effTotal": 48.5612
+    },
+    {
+      "index": 151,
+      "grades": [
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      "label": "5/1/5/1/5",
+      "bom": 4.5,
+      "yieldPct": 69.432,
+      "passCount": 34716,
+      "effTotal": 35.2863
+    },
+    {
+      "index": 152,
+      "grades": [
+        2,
+        2,
+        1,
+        2,
+        1
+      ],
+      "label": "1/1/5/1/5",
+      "bom": 5.5,
+      "yieldPct": 81.492,
+      "passCount": 40746,
+      "effTotal": 31.2914
+    },
+    {
+      "index": 153,
+      "grades": [
+        0,
+        0,
+        2,
+        2,
+        1
+      ],
+      "label": "10/10/1/1/5",
+      "bom": 4.1,
+      "yieldPct": 48.076,
+      "passCount": 24038,
+      "effTotal": 50.129
+    },
+    {
+      "index": 154,
+      "grades": [
+        1,
+        0,
+        2,
+        2,
+        1
+      ],
+      "label": "5/10/1/1/5",
+      "bom": 4.3,
+      "yieldPct": 62.906,
+      "passCount": 31453,
+      "effTotal": 38.6291
+    },
+    {
+      "index": 155,
+      "grades": [
+        2,
+        0,
+        2,
+        2,
+        1
+      ],
+      "label": "1/10/1/1/5",
+      "bom": 5.3,
+      "yieldPct": 67.462,
+      "passCount": 33731,
+      "effTotal": 37.5026
+    },
+    {
+      "index": 156,
+      "grades": [
+        0,
+        1,
+        2,
+        2,
+        1
+      ],
+      "label": "10/5/1/1/5",
+      "bom": 4.3,
+      "yieldPct": 50.404,
+      "passCount": 25202,
+      "effTotal": 48.2105
+    },
+    {
+      "index": 157,
+      "grades": [
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "label": "5/5/1/1/5",
+      "bom": 4.5,
+      "yieldPct": 80.372,
+      "passCount": 40186,
+      "effTotal": 30.4833
+    },
+    {
+      "index": 158,
+      "grades": [
+        2,
+        1,
+        2,
+        2,
+        1
+      ],
+      "label": "1/5/1/1/5",
+      "bom": 5.5,
+      "yieldPct": 97.746,
+      "passCount": 48873,
+      "effTotal": 26.088
+    },
+    {
+      "index": 159,
+      "grades": [
+        0,
+        2,
+        2,
+        2,
+        1
+      ],
+      "label": "10/1/1/1/5",
+      "bom": 5.3,
+      "yieldPct": 50.352,
+      "passCount": 25176,
+      "effTotal": 50.2463
+    },
+    {
+      "index": 160,
+      "grades": [
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "label": "5/1/1/1/5",
+      "bom": 5.5,
+      "yieldPct": 91.14,
+      "passCount": 45570,
+      "effTotal": 27.9789
+    },
+    {
+      "index": 161,
+      "grades": [
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "label": "1/1/1/1/5",
+      "bom": 6.5,
+      "yieldPct": 100,
+      "passCount": 50000,
+      "effTotal": 26.5
+    },
+    {
+      "index": 162,
+      "grades": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "label": "10/10/10/10/1",
+      "bom": 2.7,
+      "yieldPct": 35.19,
+      "passCount": 17595,
+      "effTotal": 64.507
+    },
+    {
+      "index": 163,
+      "grades": [
+        1,
+        0,
+        0,
+        0,
+        2
+      ],
+      "label": "5/10/10/10/1",
+      "bom": 2.9,
+      "yieldPct": 38.566,
+      "passCount": 19283,
+      "effTotal": 59.3787
+    },
+    {
+      "index": 164,
+      "grades": [
+        2,
+        0,
+        0,
+        0,
+        2
+      ],
+      "label": "1/10/10/10/1",
+      "bom": 3.9,
+      "yieldPct": 40.292,
+      "passCount": 20146,
+      "effTotal": 59.317
+    },
+    {
+      "index": 165,
+      "grades": [
+        0,
+        1,
+        0,
+        0,
+        2
+      ],
+      "label": "10/5/10/10/1",
+      "bom": 2.9,
+      "yieldPct": 38.154,
+      "passCount": 19077,
+      "effTotal": 60.0199
+    },
+    {
+      "index": 166,
+      "grades": [
+        1,
+        1,
+        0,
+        0,
+        2
+      ],
+      "label": "5/5/10/10/1",
+      "bom": 3.1,
+      "yieldPct": 40.708,
+      "passCount": 20354,
+      "effTotal": 56.7456
+    },
+    {
+      "index": 167,
+      "grades": [
+        2,
+        1,
+        0,
+        0,
+        2
+      ],
+      "label": "1/5/10/10/1",
+      "bom": 4.1,
+      "yieldPct": 41.9,
+      "passCount": 20950,
+      "effTotal": 57.5179
+    },
+    {
+      "index": 168,
+      "grades": [
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      "label": "10/1/10/10/1",
+      "bom": 3.9,
+      "yieldPct": 38.324,
+      "passCount": 19162,
+      "effTotal": 62.363
+    },
+    {
+      "index": 169,
+      "grades": [
+        1,
+        2,
+        0,
+        0,
+        2
+      ],
+      "label": "5/1/10/10/1",
+      "bom": 4.1,
+      "yieldPct": 41.346,
+      "passCount": 20673,
+      "effTotal": 58.2886
+    },
+    {
+      "index": 170,
+      "grades": [
+        2,
+        2,
+        0,
+        0,
+        2
+      ],
+      "label": "1/1/10/10/1",
+      "bom": 5.1,
+      "yieldPct": 41.808,
+      "passCount": 20904,
+      "effTotal": 60.0364
+    },
+    {
+      "index": 171,
+      "grades": [
+        0,
+        0,
+        1,
+        0,
+        2
+      ],
+      "label": "10/10/5/10/1",
+      "bom": 2.9,
+      "yieldPct": 42.662,
+      "passCount": 21331,
+      "effTotal": 53.6777
+    },
+    {
+      "index": 172,
+      "grades": [
+        1,
+        0,
+        1,
+        0,
+        2
+      ],
+      "label": "5/10/5/10/1",
+      "bom": 3.1,
+      "yieldPct": 52.404,
+      "passCount": 26202,
+      "effTotal": 44.0806
+    },
+    {
+      "index": 173,
+      "grades": [
+        2,
+        0,
+        1,
+        0,
+        2
+      ],
+      "label": "1/10/5/10/1",
+      "bom": 4.1,
+      "yieldPct": 56.02,
+      "passCount": 28010,
+      "effTotal": 43.0203
+    },
+    {
+      "index": 174,
+      "grades": [
+        0,
+        1,
+        1,
+        0,
+        2
+      ],
+      "label": "10/5/5/10/1",
+      "bom": 3.1,
+      "yieldPct": 46.392,
+      "passCount": 23196,
+      "effTotal": 49.7931
+    },
+    {
+      "index": 175,
+      "grades": [
+        1,
+        1,
+        1,
+        0,
+        2
+      ],
+      "label": "5/5/5/10/1",
+      "bom": 3.3,
+      "yieldPct": 60.338,
+      "passCount": 30169,
+      "effTotal": 38.6158
+    },
+    {
+      "index": 176,
+      "grades": [
+        2,
+        1,
+        1,
+        0,
+        2
+      ],
+      "label": "1/5/5/10/1",
+      "bom": 4.3,
+      "yieldPct": 67.232,
+      "passCount": 33616,
+      "effTotal": 36.1435
+    },
+    {
+      "index": 177,
+      "grades": [
+        0,
+        2,
+        1,
+        0,
+        2
+      ],
+      "label": "10/1/5/10/1",
+      "bom": 4.1,
+      "yieldPct": 47.514,
+      "passCount": 23757,
+      "effTotal": 50.7219
+    },
+    {
+      "index": 178,
+      "grades": [
+        1,
+        2,
+        1,
+        0,
+        2
+      ],
+      "label": "5/1/5/10/1",
+      "bom": 4.3,
+      "yieldPct": 63.684,
+      "passCount": 31842,
+      "effTotal": 38.1572
+    },
+    {
+      "index": 179,
+      "grades": [
+        2,
+        2,
+        1,
+        0,
+        2
+      ],
+      "label": "1/1/5/10/1",
+      "bom": 5.3,
+      "yieldPct": 70.602,
+      "passCount": 35301,
+      "effTotal": 35.8347
+    },
+    {
+      "index": 180,
+      "grades": [
+        0,
+        0,
+        2,
+        0,
+        2
+      ],
+      "label": "10/10/1/10/1",
+      "bom": 3.9,
+      "yieldPct": 45.74,
+      "passCount": 22870,
+      "effTotal": 52.2519
+    },
+    {
+      "index": 181,
+      "grades": [
+        1,
+        0,
+        2,
+        0,
+        2
+      ],
+      "label": "5/10/1/10/1",
+      "bom": 4.1,
+      "yieldPct": 57.966,
+      "passCount": 28983,
+      "effTotal": 41.5761
+    },
+    {
+      "index": 182,
+      "grades": [
+        2,
+        0,
+        2,
+        0,
+        2
+      ],
+      "label": "1/10/1/10/1",
+      "bom": 5.1,
+      "yieldPct": 63.102,
+      "passCount": 31551,
+      "effTotal": 39.7769
+    },
+    {
+      "index": 183,
+      "grades": [
+        0,
+        1,
+        2,
+        0,
+        2
+      ],
+      "label": "10/5/1/10/1",
+      "bom": 4.1,
+      "yieldPct": 49.336,
+      "passCount": 24668,
+      "effTotal": 48.8487
+    },
+    {
+      "index": 184,
+      "grades": [
+        1,
+        1,
+        2,
+        0,
+        2
+      ],
+      "label": "5/5/1/10/1",
+      "bom": 4.3,
+      "yieldPct": 71.526,
+      "passCount": 35763,
+      "effTotal": 33.9737
+    },
+    {
+      "index": 185,
+      "grades": [
+        2,
+        1,
+        2,
+        0,
+        2
+      ],
+      "label": "1/5/1/10/1",
+      "bom": 5.3,
+      "yieldPct": 82.23,
+      "passCount": 41115,
+      "effTotal": 30.7674
+    },
+    {
+      "index": 186,
+      "grades": [
+        0,
+        2,
+        2,
+        0,
+        2
+      ],
+      "label": "10/1/1/10/1",
+      "bom": 5.1,
+      "yieldPct": 50.362,
+      "passCount": 25181,
+      "effTotal": 49.8392
+    },
+    {
+      "index": 187,
+      "grades": [
+        1,
+        2,
+        2,
+        0,
+        2
+      ],
+      "label": "5/1/1/10/1",
+      "bom": 5.3,
+      "yieldPct": 75.982,
+      "passCount": 37991,
+      "effTotal": 33.2974
+    },
+    {
+      "index": 188,
+      "grades": [
+        2,
+        2,
+        2,
+        0,
+        2
+      ],
+      "label": "1/1/1/10/1",
+      "bom": 6.3,
+      "yieldPct": 94.222,
+      "passCount": 47111,
+      "effTotal": 27.9128
+    },
+    {
+      "index": 189,
+      "grades": [
+        0,
+        0,
+        0,
+        1,
+        2
+      ],
+      "label": "10/10/10/5/1",
+      "bom": 2.9,
+      "yieldPct": 36.236,
+      "passCount": 18118,
+      "effTotal": 63.1968
+    },
+    {
+      "index": 190,
+      "grades": [
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "label": "5/10/10/5/1",
+      "bom": 3.1,
+      "yieldPct": 39.97,
+      "passCount": 19985,
+      "effTotal": 57.7933
+    },
+    {
+      "index": 191,
+      "grades": [
+        2,
+        0,
+        0,
+        1,
+        2
+      ],
+      "label": "1/10/10/5/1",
+      "bom": 4.1,
+      "yieldPct": 41.212,
+      "passCount": 20606,
+      "effTotal": 58.4781
+    },
+    {
+      "index": 192,
+      "grades": [
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      "label": "10/5/10/5/1",
+      "bom": 3.1,
+      "yieldPct": 38.326,
+      "passCount": 19163,
+      "effTotal": 60.2724
+    },
+    {
+      "index": 193,
+      "grades": [
+        1,
+        1,
+        0,
+        1,
+        2
+      ],
+      "label": "5/5/10/5/1",
+      "bom": 3.3,
+      "yieldPct": 41.74,
+      "passCount": 20870,
+      "effTotal": 55.8218
+    },
+    {
+      "index": 194,
+      "grades": [
+        2,
+        1,
+        0,
+        1,
+        2
+      ],
+      "label": "1/5/10/5/1",
+      "bom": 4.3,
+      "yieldPct": 41.472,
+      "passCount": 20736,
+      "effTotal": 58.5938
+    },
+    {
+      "index": 195,
+      "grades": [
+        0,
+        2,
+        0,
+        1,
+        2
+      ],
+      "label": "10/1/10/5/1",
+      "bom": 4.1,
+      "yieldPct": 39.588,
+      "passCount": 19794,
+      "effTotal": 60.877
+    },
+    {
+      "index": 196,
+      "grades": [
+        1,
+        2,
+        0,
+        1,
+        2
+      ],
+      "label": "5/1/10/5/1",
+      "bom": 4.3,
+      "yieldPct": 41.772,
+      "passCount": 20886,
+      "effTotal": 58.1729
+    },
+    {
+      "index": 197,
+      "grades": [
+        2,
+        2,
+        0,
+        1,
+        2
+      ],
+      "label": "1/1/10/5/1",
+      "bom": 5.3,
+      "yieldPct": 41.546,
+      "passCount": 20773,
+      "effTotal": 60.8964
+    },
+    {
+      "index": 198,
+      "grades": [
+        0,
+        0,
+        1,
+        1,
+        2
+      ],
+      "label": "10/10/5/5/1",
+      "bom": 3.1,
+      "yieldPct": 44.224,
+      "passCount": 22112,
+      "effTotal": 52.2341
+    },
+    {
+      "index": 199,
+      "grades": [
+        1,
+        0,
+        1,
+        1,
+        2
+      ],
+      "label": "5/10/5/5/1",
+      "bom": 3.3,
+      "yieldPct": 54.738,
+      "passCount": 27369,
+      "effTotal": 42.5664
+    },
+    {
+      "index": 200,
+      "grades": [
+        2,
+        0,
+        1,
+        1,
+        2
+      ],
+      "label": "1/10/5/5/1",
+      "bom": 4.3,
+      "yieldPct": 58.654,
+      "passCount": 29327,
+      "effTotal": 41.4294
+    },
+    {
+      "index": 201,
+      "grades": [
+        0,
+        1,
+        1,
+        1,
+        2
+      ],
+      "label": "10/5/5/5/1",
+      "bom": 3.3,
+      "yieldPct": 47.624,
+      "passCount": 23812,
+      "effTotal": 48.9249
+    },
+    {
+      "index": 202,
+      "grades": [
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "label": "5/5/5/5/1",
+      "bom": 3.5,
+      "yieldPct": 64.908,
+      "passCount": 32454,
+      "effTotal": 36.2051
+    },
+    {
+      "index": 203,
+      "grades": [
+        2,
+        1,
+        1,
+        1,
+        2
+      ],
+      "label": "1/5/5/5/1",
+      "bom": 4.5,
+      "yieldPct": 72.744,
+      "passCount": 36372,
+      "effTotal": 33.6798
+    },
+    {
+      "index": 204,
+      "grades": [
+        0,
+        2,
+        1,
+        1,
+        2
+      ],
+      "label": "10/1/5/5/1",
+      "bom": 4.3,
+      "yieldPct": 48.806,
+      "passCount": 24403,
+      "effTotal": 49.789
+    },
+    {
+      "index": 205,
+      "grades": [
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "label": "5/1/5/5/1",
+      "bom": 4.5,
+      "yieldPct": 68.346,
+      "passCount": 34173,
+      "effTotal": 35.847
+    },
+    {
+      "index": 206,
+      "grades": [
+        2,
+        2,
+        1,
+        1,
+        2
+      ],
+      "label": "1/1/5/5/1",
+      "bom": 5.5,
+      "yieldPct": 79.022,
+      "passCount": 39511,
+      "effTotal": 32.2695
+    },
+    {
+      "index": 207,
+      "grades": [
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "label": "10/10/1/5/1",
+      "bom": 4.1,
+      "yieldPct": 47.706,
+      "passCount": 23853,
+      "effTotal": 50.5178
+    },
+    {
+      "index": 208,
+      "grades": [
+        1,
+        0,
+        2,
+        1,
+        2
+      ],
+      "label": "5/10/1/5/1",
+      "bom": 4.3,
+      "yieldPct": 61.444,
+      "passCount": 30722,
+      "effTotal": 39.5482
+    },
+    {
+      "index": 209,
+      "grades": [
+        2,
+        0,
+        2,
+        1,
+        2
+      ],
+      "label": "1/10/1/5/1",
+      "bom": 5.3,
+      "yieldPct": 67.116,
+      "passCount": 33558,
+      "effTotal": 37.6959
+    },
+    {
+      "index": 210,
+      "grades": [
+        0,
+        1,
+        2,
+        1,
+        2
+      ],
+      "label": "10/5/1/5/1",
+      "bom": 4.3,
+      "yieldPct": 50.006,
+      "passCount": 25003,
+      "effTotal": 48.5942
+    },
+    {
+      "index": 211,
+      "grades": [
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "label": "5/5/1/5/1",
+      "bom": 4.5,
+      "yieldPct": 78.618,
+      "passCount": 39309,
+      "effTotal": 31.1633
+    },
+    {
+      "index": 212,
+      "grades": [
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "label": "1/5/1/5/1",
+      "bom": 5.5,
+      "yieldPct": 94.598,
+      "passCount": 47299,
+      "effTotal": 26.9562
+    },
+    {
+      "index": 213,
+      "grades": [
+        0,
+        2,
+        2,
+        1,
+        2
+      ],
+      "label": "10/1/1/5/1",
+      "bom": 5.3,
+      "yieldPct": 50.41,
+      "passCount": 25205,
+      "effTotal": 50.1885
+    },
+    {
+      "index": 214,
+      "grades": [
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "label": "5/1/1/5/1",
+      "bom": 5.5,
+      "yieldPct": 87.138,
+      "passCount": 43569,
+      "effTotal": 29.2639
+    },
+    {
+      "index": 215,
+      "grades": [
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "label": "1/1/1/5/1",
+      "bom": 6.5,
+      "yieldPct": 99.996,
+      "passCount": 49998,
+      "effTotal": 26.5011
+    },
+    {
+      "index": 216,
+      "grades": [
+        0,
+        0,
+        0,
+        2,
+        2
+      ],
+      "label": "10/10/10/1/1",
+      "bom": 3.9,
+      "yieldPct": 36.546,
+      "passCount": 18273,
+      "effTotal": 65.397
+    },
+    {
+      "index": 217,
+      "grades": [
+        1,
+        0,
+        0,
+        2,
+        2
+      ],
+      "label": "5/10/10/1/1",
+      "bom": 4.1,
+      "yieldPct": 40.14,
+      "passCount": 20070,
+      "effTotal": 60.0399
+    },
+    {
+      "index": 218,
+      "grades": [
+        2,
+        0,
+        0,
+        2,
+        2
+      ],
+      "label": "1/10/10/1/1",
+      "bom": 5.1,
+      "yieldPct": 41.26,
+      "passCount": 20630,
+      "effTotal": 60.8337
+    },
+    {
+      "index": 219,
+      "grades": [
+        0,
+        1,
+        0,
+        2,
+        2
+      ],
+      "label": "10/5/10/1/1",
+      "bom": 4.1,
+      "yieldPct": 39.358,
+      "passCount": 19679,
+      "effTotal": 61.2328
+    },
+    {
+      "index": 220,
+      "grades": [
+        1,
+        1,
+        0,
+        2,
+        2
+      ],
+      "label": "5/5/10/1/1",
+      "bom": 4.3,
+      "yieldPct": 41.346,
+      "passCount": 20673,
+      "effTotal": 58.7723
+    },
+    {
+      "index": 221,
+      "grades": [
+        2,
+        1,
+        0,
+        2,
+        2
+      ],
+      "label": "1/5/10/1/1",
+      "bom": 5.3,
+      "yieldPct": 41.782,
+      "passCount": 20891,
+      "effTotal": 60.5524
+    },
+    {
+      "index": 222,
+      "grades": [
+        0,
+        2,
+        0,
+        2,
+        2
+      ],
+      "label": "10/1/10/1/1",
+      "bom": 5.1,
+      "yieldPct": 39.764,
+      "passCount": 19882,
+      "effTotal": 63.1224
+    },
+    {
+      "index": 223,
+      "grades": [
+        1,
+        2,
+        0,
+        2,
+        2
+      ],
+      "label": "5/1/10/1/1",
+      "bom": 5.3,
+      "yieldPct": 41.674,
+      "passCount": 20837,
+      "effTotal": 60.7093
+    },
+    {
+      "index": 224,
+      "grades": [
+        2,
+        2,
+        0,
+        2,
+        2
+      ],
+      "label": "1/1/10/1/1",
+      "bom": 6.3,
+      "yieldPct": 41.816,
+      "passCount": 20908,
+      "effTotal": 62.8946
+    },
+    {
+      "index": 225,
+      "grades": [
+        0,
+        0,
+        1,
+        2,
+        2
+      ],
+      "label": "10/10/5/1/1",
+      "bom": 4.1,
+      "yieldPct": 44.692,
+      "passCount": 22346,
+      "effTotal": 53.9246
+    },
+    {
+      "index": 226,
+      "grades": [
+        1,
+        0,
+        1,
+        2,
+        2
+      ],
+      "label": "5/10/5/1/1",
+      "bom": 4.3,
+      "yieldPct": 55.614,
+      "passCount": 27807,
+      "effTotal": 43.694
+    },
+    {
+      "index": 227,
+      "grades": [
+        2,
+        0,
+        1,
+        2,
+        2
+      ],
+      "label": "1/10/5/1/1",
+      "bom": 5.3,
+      "yieldPct": 60.14,
+      "passCount": 30070,
+      "effTotal": 42.0685
+    },
+    {
+      "index": 228,
+      "grades": [
+        0,
+        1,
+        1,
+        2,
+        2
+      ],
+      "label": "10/5/5/1/1",
+      "bom": 4.3,
+      "yieldPct": 48.332,
+      "passCount": 24166,
+      "effTotal": 50.2772
+    },
+    {
+      "index": 229,
+      "grades": [
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "label": "5/5/5/1/1",
+      "bom": 4.5,
+      "yieldPct": 66.394,
+      "passCount": 33197,
+      "effTotal": 36.9009
+    },
+    {
+      "index": 230,
+      "grades": [
+        2,
+        1,
+        1,
+        2,
+        2
+      ],
+      "label": "1/5/5/1/1",
+      "bom": 5.5,
+      "yieldPct": 74.74,
+      "passCount": 37370,
+      "effTotal": 34.1183
+    },
+    {
+      "index": 231,
+      "grades": [
+        0,
+        2,
+        1,
+        2,
+        2
+      ],
+      "label": "10/1/5/1/1",
+      "bom": 5.3,
+      "yieldPct": 49.85,
+      "passCount": 24925,
+      "effTotal": 50.7523
+    },
+    {
+      "index": 232,
+      "grades": [
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      "label": "5/1/5/1/1",
+      "bom": 5.5,
+      "yieldPct": 69.99,
+      "passCount": 34995,
+      "effTotal": 36.4338
+    },
+    {
+      "index": 233,
+      "grades": [
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "label": "1/1/5/1/1",
+      "bom": 6.5,
+      "yieldPct": 82.882,
+      "passCount": 41441,
+      "effTotal": 31.9732
+    },
+    {
+      "index": 234,
+      "grades": [
+        0,
+        0,
+        2,
+        2,
+        2
+      ],
+      "label": "10/10/1/1/1",
+      "bom": 5.1,
+      "yieldPct": 47.83,
+      "passCount": 23915,
+      "effTotal": 52.4775
+    },
+    {
+      "index": 235,
+      "grades": [
+        1,
+        0,
+        2,
+        2,
+        2
+      ],
+      "label": "5/10/1/1/1",
+      "bom": 5.3,
+      "yieldPct": 62.732,
+      "passCount": 31366,
+      "effTotal": 40.3303
+    },
+    {
+      "index": 236,
+      "grades": [
+        2,
+        0,
+        2,
+        2,
+        2
+      ],
+      "label": "1/10/1/1/1",
+      "bom": 6.3,
+      "yieldPct": 67.648,
+      "passCount": 33824,
+      "effTotal": 38.8777
+    },
+    {
+      "index": 237,
+      "grades": [
+        0,
+        1,
+        2,
+        2,
+        2
+      ],
+      "label": "10/5/1/1/1",
+      "bom": 5.3,
+      "yieldPct": 50.588,
+      "passCount": 25294,
+      "effTotal": 50.0119
+    },
+    {
+      "index": 238,
+      "grades": [
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "label": "5/5/1/1/1",
+      "bom": 5.5,
+      "yieldPct": 81.248,
+      "passCount": 40624,
+      "effTotal": 31.3854
+    },
+    {
+      "index": 239,
+      "grades": [
+        2,
+        1,
+        2,
+        2,
+        2
+      ],
+      "label": "1/5/1/1/1",
+      "bom": 6.5,
+      "yieldPct": 99.044,
+      "passCount": 49522,
+      "effTotal": 26.7558
+    },
+    {
+      "index": 240,
+      "grades": [
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      "label": "10/1/1/1/1",
+      "bom": 6.3,
+      "yieldPct": 50.336,
+      "passCount": 25168,
+      "effTotal": 52.2489
+    },
+    {
+      "index": 241,
+      "grades": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "label": "5/1/1/1/1",
+      "bom": 6.5,
+      "yieldPct": 93.388,
+      "passCount": 46694,
+      "effTotal": 28.3762
+    },
+    {
+      "index": 242,
+      "grades": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "label": "1/1/1/1/1",
+      "bom": 7.5,
+      "yieldPct": 100,
+      "passCount": 50000,
+      "effTotal": 27.5
+    }
+  ],
+  "convergence": [
+    {
+      "n": 10,
+      "all1": 100,
+      "hybrid": 100,
+      "all5": 70,
+      "all10": 50
+    },
+    {
+      "n": 12,
+      "all1": 100,
+      "hybrid": 100,
+      "all5": 66.6667,
+      "all10": 41.6667
+    },
+    {
+      "n": 15,
+      "all1": 100,
+      "hybrid": 100,
+      "all5": 66.6667,
+      "all10": 33.3333
+    },
+    {
+      "n": 18,
+      "all1": 100,
+      "hybrid": 100,
+      "all5": 66.6667,
+      "all10": 33.3333
+    },
+    {
+      "n": 22,
+      "all1": 100,
+      "hybrid": 100,
+      "all5": 68.1818,
+      "all10": 31.8182
+    },
+    {
+      "n": 27,
+      "all1": 100,
+      "hybrid": 100,
+      "all5": 66.6667,
+      "all10": 33.3333
+    },
+    {
+      "n": 33,
+      "all1": 100,
+      "hybrid": 100,
+      "all5": 72.7273,
+      "all10": 30.303
+    },
+    {
+      "n": 40,
+      "all1": 100,
+      "hybrid": 100,
+      "all5": 72.5,
+      "all10": 30
+    },
+    {
+      "n": 50,
+      "all1": 100,
+      "hybrid": 100,
+      "all5": 68,
+      "all10": 30
+    },
+    {
+      "n": 60,
+      "all1": 100,
+      "hybrid": 100,
+      "all5": 68.3333,
+      "all10": 28.3333
+    },
+    {
+      "n": 75,
+      "all1": 100,
+      "hybrid": 100,
+      "all5": 70.6667,
+      "all10": 29.3333
+    },
+    {
+      "n": 90,
+      "all1": 100,
+      "hybrid": 100,
+      "all5": 68.8889,
+      "all10": 32.2222
+    },
+    {
+      "n": 100,
+      "all1": 100,
+      "hybrid": 100,
+      "all5": 66,
+      "all10": 35
+    },
+    {
+      "n": 120,
+      "all1": 100,
+      "hybrid": 100,
+      "all5": 64.1667,
+      "all10": 37.5
+    },
+    {
+      "n": 150,
+      "all1": 100,
+      "hybrid": 100,
+      "all5": 64.6667,
+      "all10": 37.3333
+    },
+    {
+      "n": 180,
+      "all1": 100,
+      "hybrid": 100,
+      "all5": 66.1111,
+      "all10": 37.7778
+    },
+    {
+      "n": 220,
+      "all1": 100,
+      "hybrid": 100,
+      "all5": 67.2727,
+      "all10": 37.2727
+    },
+    {
+      "n": 270,
+      "all1": 100,
+      "hybrid": 100,
+      "all5": 67.4074,
+      "all10": 36.2963
+    },
+    {
+      "n": 330,
+      "all1": 100,
+      "hybrid": 99.697,
+      "all5": 66.9697,
+      "all10": 34.8485
+    },
+    {
+      "n": 400,
+      "all1": 100,
+      "hybrid": 99.75,
+      "all5": 67.25,
+      "all10": 34.5
+    },
+    {
+      "n": 500,
+      "all1": 100,
+      "hybrid": 99.8,
+      "all5": 65.8,
+      "all10": 33.4
+    },
+    {
+      "n": 600,
+      "all1": 100,
+      "hybrid": 99.8333,
+      "all5": 65.8333,
+      "all10": 34
+    },
+    {
+      "n": 750,
+      "all1": 100,
+      "hybrid": 99.7333,
+      "all5": 65.8667,
+      "all10": 34.5333
+    },
+    {
+      "n": 900,
+      "all1": 100,
+      "hybrid": 99.7778,
+      "all5": 66.2222,
+      "all10": 35.6667
+    },
+    {
+      "n": 1000,
+      "all1": 100,
+      "hybrid": 99.8,
+      "all5": 66.9,
+      "all10": 35.6
+    },
+    {
+      "n": 1200,
+      "all1": 100,
+      "hybrid": 99.75,
+      "all5": 66.5833,
+      "all10": 36.8333
+    },
+    {
+      "n": 1500,
+      "all1": 100,
+      "hybrid": 99.7333,
+      "all5": 65.7333,
+      "all10": 37.4
+    },
+    {
+      "n": 1800,
+      "all1": 100,
+      "hybrid": 99.7222,
+      "all5": 64.6111,
+      "all10": 36.8333
+    },
+    {
+      "n": 2200,
+      "all1": 100,
+      "hybrid": 99.7727,
+      "all5": 64.7727,
+      "all10": 35.9545
+    },
+    {
+      "n": 2700,
+      "all1": 100,
+      "hybrid": 99.7778,
+      "all5": 65.1852,
+      "all10": 34.7778
+    },
+    {
+      "n": 3300,
+      "all1": 100,
+      "hybrid": 99.8182,
+      "all5": 65.3636,
+      "all10": 35.1818
+    },
+    {
+      "n": 4000,
+      "all1": 100,
+      "hybrid": 99.825,
+      "all5": 65.15,
+      "all10": 34.9
+    },
+    {
+      "n": 5000,
+      "all1": 100,
+      "hybrid": 99.82,
+      "all5": 64.82,
+      "all10": 35.02
+    },
+    {
+      "n": 6000,
+      "all1": 100,
+      "hybrid": 99.8333,
+      "all5": 64.8833,
+      "all10": 35.1167
+    },
+    {
+      "n": 7500,
+      "all1": 100,
+      "hybrid": 99.7867,
+      "all5": 65.2667,
+      "all10": 35.2933
+    },
+    {
+      "n": 9000,
+      "all1": 100,
+      "hybrid": 99.8,
+      "all5": 65.3889,
+      "all10": 35.3778
+    },
+    {
+      "n": 10000,
+      "all1": 100,
+      "hybrid": 99.8,
+      "all5": 65.44,
+      "all10": 35.2
+    },
+    {
+      "n": 12000,
+      "all1": 100,
+      "hybrid": 99.8167,
+      "all5": 65.2167,
+      "all10": 35.1083
+    },
+    {
+      "n": 15000,
+      "all1": 100,
+      "hybrid": 99.8267,
+      "all5": 65.2067,
+      "all10": 35.34
+    },
+    {
+      "n": 18000,
+      "all1": 100,
+      "hybrid": 99.8111,
+      "all5": 65.0278,
+      "all10": 35.1389
+    },
+    {
+      "n": 22000,
+      "all1": 100,
+      "hybrid": 99.8182,
+      "all5": 64.8636,
+      "all10": 35.3182
+    },
+    {
+      "n": 27000,
+      "all1": 100,
+      "hybrid": 99.8296,
+      "all5": 64.6481,
+      "all10": 35.2481
+    },
+    {
+      "n": 33000,
+      "all1": 100,
+      "hybrid": 99.8333,
+      "all5": 64.5788,
+      "all10": 35.1848
+    },
+    {
+      "n": 40000,
+      "all1": 100,
+      "hybrid": 99.825,
+      "all5": 64.42,
+      "all10": 35.145
+    },
+    {
+      "n": 50000,
+      "all1": 100,
+      "hybrid": 99.82,
+      "all5": 64.382,
+      "all10": 35.25
+    },
+    {
+      "n": 60000,
+      "all1": 100,
+      "hybrid": 99.82,
+      "all5": 64.4533,
+      "all10": 35.2433
+    },
+    {
+      "n": 75000,
+      "all1": 100,
+      "hybrid": 99.8333,
+      "all5": 64.412,
+      "all10": 35.2493
+    },
+    {
+      "n": 90000,
+      "all1": 100,
+      "hybrid": 99.83,
+      "all5": 64.2756,
+      "all10": 35.1844
+    },
+    {
+      "n": 100000,
+      "all1": 100,
+      "hybrid": 99.83,
+      "all5": 64.246,
+      "all10": 35.194
+    },
+    {
+      "n": 120000,
+      "all1": 100,
+      "hybrid": 99.835,
+      "all5": 64.2658,
+      "all10": 35.2783
+    },
+    {
+      "n": 150000,
+      "all1": 100,
+      "hybrid": 99.8333,
+      "all5": 64.34,
+      "all10": 35.2973
+    },
+    {
+      "n": 175000,
+      "all1": 100,
+      "hybrid": 99.836,
+      "all5": 64.3714,
+      "all10": 35.3051
+    },
+    {
+      "n": 200000,
+      "all1": 100,
+      "hybrid": 99.829,
+      "all5": 64.349,
+      "all10": 35.291
+    }
+  ],
+  "histograms": {
+    "all1": [
+      {
+        "center": 8.833924,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 8.877793,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 8.921662,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 8.965531,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.009401,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.05327,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.097139,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.141008,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.184877,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.228747,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.272616,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.316485,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.360354,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.404223,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.448093,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.491962,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.535831,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.5797,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.623569,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.667439,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.711308,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.755177,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.799046,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.842916,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.886785,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.930654,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.974523,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.018392,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.062262,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.106131,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.15,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.193869,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.237738,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.281608,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.325477,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.369346,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.413215,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.457084,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.500954,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.544823,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.588692,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.632561,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.676431,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.7203,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.764169,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.808038,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.851907,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.895777,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.939646,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.983515,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 11.027384,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 11.071253,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 11.115123,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 11.158992,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 11.202861,
+        "relPct": 0.0065,
+        "count": 13
+      },
+      {
+        "center": 11.24673,
+        "relPct": 0.338,
+        "count": 676
+      },
+      {
+        "center": 11.290599,
+        "relPct": 2.679,
+        "count": 5358
+      },
+      {
+        "center": 11.334469,
+        "relPct": 8.502,
+        "count": 17004
+      },
+      {
+        "center": 11.378338,
+        "relPct": 16.327,
+        "count": 32654
+      },
+      {
+        "center": 11.422207,
+        "relPct": 22.1335,
+        "count": 44267
+      },
+      {
+        "center": 11.466076,
+        "relPct": 22.101,
+        "count": 44202
+      },
+      {
+        "center": 11.509946,
+        "relPct": 16.175,
+        "count": 32350
+      },
+      {
+        "center": 11.553815,
+        "relPct": 8.553,
+        "count": 17106
+      },
+      {
+        "center": 11.597684,
+        "relPct": 2.787,
+        "count": 5574
+      },
+      {
+        "center": 11.641553,
+        "relPct": 0.3955,
+        "count": 791
+      },
+      {
+        "center": 11.685422,
+        "relPct": 0.0025,
+        "count": 5
+      },
+      {
+        "center": 11.729292,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 11.773161,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 11.81703,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 11.860899,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 11.904768,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 11.948638,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 11.992507,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.036376,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.080245,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.124114,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.167984,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.211853,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.255722,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.299591,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.34346,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.38733,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.431199,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.475068,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.518937,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.562807,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.606676,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.650545,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.694414,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.738283,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.782153,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.826022,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.869891,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.91376,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.957629,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.001499,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.045368,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.089237,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.133106,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.176975,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.220845,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.264714,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.308583,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.352452,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.396322,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.440191,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.48406,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.527929,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.571798,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.615668,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.659537,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.703406,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.747275,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.791144,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.835014,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.878883,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.922752,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.966621,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 14.01049,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 14.05436,
+        "relPct": 0,
+        "count": 0
+      }
+    ],
+    "hybrid": [
+      {
+        "center": 8.833924,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 8.877793,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 8.921662,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 8.965531,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.009401,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.05327,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.097139,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.141008,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.184877,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.228747,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.272616,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.316485,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.360354,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.404223,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.448093,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.491962,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.535831,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.5797,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.623569,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.667439,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.711308,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.755177,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.799046,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.842916,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.886785,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.930654,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.974523,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.018392,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.062262,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.106131,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.15,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.193869,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.237738,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.281608,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.325477,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.369346,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.413215,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.457084,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.500954,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.544823,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.588692,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.632561,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.676431,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.7203,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.764169,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.808038,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.851907,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.895777,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.939646,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.983515,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 11.027384,
+        "relPct": 0.0035,
+        "count": 7
+      },
+      {
+        "center": 11.071253,
+        "relPct": 0.0395,
+        "count": 79
+      },
+      {
+        "center": 11.115123,
+        "relPct": 0.2495,
+        "count": 499
+      },
+      {
+        "center": 11.158992,
+        "relPct": 0.95,
+        "count": 1900
+      },
+      {
+        "center": 11.202861,
+        "relPct": 2.335,
+        "count": 4670
+      },
+      {
+        "center": 11.24673,
+        "relPct": 4.5865,
+        "count": 9173
+      },
+      {
+        "center": 11.290599,
+        "relPct": 7.2865,
+        "count": 14573
+      },
+      {
+        "center": 11.334469,
+        "relPct": 9.8925,
+        "count": 19785
+      },
+      {
+        "center": 11.378338,
+        "relPct": 11.9645,
+        "count": 23929
+      },
+      {
+        "center": 11.422207,
+        "relPct": 12.694,
+        "count": 25388
+      },
+      {
+        "center": 11.466076,
+        "relPct": 12.659,
+        "count": 25318
+      },
+      {
+        "center": 11.509946,
+        "relPct": 11.6275,
+        "count": 23255
+      },
+      {
+        "center": 11.553815,
+        "relPct": 9.6795,
+        "count": 19359
+      },
+      {
+        "center": 11.597684,
+        "relPct": 7.2645,
+        "count": 14529
+      },
+      {
+        "center": 11.641553,
+        "relPct": 4.616,
+        "count": 9232
+      },
+      {
+        "center": 11.685422,
+        "relPct": 2.5865,
+        "count": 5173
+      },
+      {
+        "center": 11.729292,
+        "relPct": 1.1215,
+        "count": 2243
+      },
+      {
+        "center": 11.773161,
+        "relPct": 0.367,
+        "count": 734
+      },
+      {
+        "center": 11.81703,
+        "relPct": 0.0715,
+        "count": 143
+      },
+      {
+        "center": 11.860899,
+        "relPct": 0.0055,
+        "count": 11
+      },
+      {
+        "center": 11.904768,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 11.948638,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 11.992507,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.036376,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.080245,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.124114,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.167984,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.211853,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.255722,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.299591,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.34346,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.38733,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.431199,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.475068,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.518937,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.562807,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.606676,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.650545,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.694414,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.738283,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.782153,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.826022,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.869891,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.91376,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.957629,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.001499,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.045368,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.089237,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.133106,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.176975,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.220845,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.264714,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.308583,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.352452,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.396322,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.440191,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.48406,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.527929,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.571798,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.615668,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.659537,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.703406,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.747275,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.791144,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.835014,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.878883,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.922752,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.966621,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 14.01049,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 14.05436,
+        "relPct": 0,
+        "count": 0
+      }
+    ],
+    "all5": [
+      {
+        "center": 8.833924,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 8.877793,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 8.921662,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 8.965531,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.009401,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.05327,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.097139,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.141008,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.184877,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.228747,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.272616,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.316485,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.360354,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.404223,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.448093,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.491962,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.535831,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.5797,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.623569,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.667439,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.711308,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.755177,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.799046,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.842916,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.886785,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.930654,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.974523,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.018392,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.062262,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.106131,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.15,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.193869,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.237738,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.281608,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 10.325477,
+        "relPct": 0.0015,
+        "count": 3
+      },
+      {
+        "center": 10.369346,
+        "relPct": 0.0085,
+        "count": 17
+      },
+      {
+        "center": 10.413215,
+        "relPct": 0.015,
+        "count": 30
+      },
+      {
+        "center": 10.457084,
+        "relPct": 0.0315,
+        "count": 63
+      },
+      {
+        "center": 10.500954,
+        "relPct": 0.0705,
+        "count": 141
+      },
+      {
+        "center": 10.544823,
+        "relPct": 0.1265,
+        "count": 253
+      },
+      {
+        "center": 10.588692,
+        "relPct": 0.2185,
+        "count": 437
+      },
+      {
+        "center": 10.632561,
+        "relPct": 0.339,
+        "count": 678
+      },
+      {
+        "center": 10.676431,
+        "relPct": 0.4755,
+        "count": 951
+      },
+      {
+        "center": 10.7203,
+        "relPct": 0.665,
+        "count": 1330
+      },
+      {
+        "center": 10.764169,
+        "relPct": 0.856,
+        "count": 1712
+      },
+      {
+        "center": 10.808038,
+        "relPct": 1.093,
+        "count": 2186
+      },
+      {
+        "center": 10.851907,
+        "relPct": 1.3745,
+        "count": 2749
+      },
+      {
+        "center": 10.895777,
+        "relPct": 1.645,
+        "count": 3290
+      },
+      {
+        "center": 10.939646,
+        "relPct": 1.996,
+        "count": 3992
+      },
+      {
+        "center": 10.983515,
+        "relPct": 2.331,
+        "count": 4662
+      },
+      {
+        "center": 11.027384,
+        "relPct": 2.651,
+        "count": 5302
+      },
+      {
+        "center": 11.071253,
+        "relPct": 3.0175,
+        "count": 6035
+      },
+      {
+        "center": 11.115123,
+        "relPct": 3.3435,
+        "count": 6687
+      },
+      {
+        "center": 11.158992,
+        "relPct": 3.6175,
+        "count": 7235
+      },
+      {
+        "center": 11.202861,
+        "relPct": 3.9875,
+        "count": 7975
+      },
+      {
+        "center": 11.24673,
+        "relPct": 4.1345,
+        "count": 8269
+      },
+      {
+        "center": 11.290599,
+        "relPct": 4.441,
+        "count": 8882
+      },
+      {
+        "center": 11.334469,
+        "relPct": 4.4785,
+        "count": 8957
+      },
+      {
+        "center": 11.378338,
+        "relPct": 4.5915,
+        "count": 9183
+      },
+      {
+        "center": 11.422207,
+        "relPct": 4.593,
+        "count": 9186
+      },
+      {
+        "center": 11.466076,
+        "relPct": 4.6655,
+        "count": 9331
+      },
+      {
+        "center": 11.509946,
+        "relPct": 4.477,
+        "count": 8954
+      },
+      {
+        "center": 11.553815,
+        "relPct": 4.3405,
+        "count": 8681
+      },
+      {
+        "center": 11.597684,
+        "relPct": 4.3035,
+        "count": 8607
+      },
+      {
+        "center": 11.641553,
+        "relPct": 4.0315,
+        "count": 8063
+      },
+      {
+        "center": 11.685422,
+        "relPct": 3.7595,
+        "count": 7519
+      },
+      {
+        "center": 11.729292,
+        "relPct": 3.51,
+        "count": 7020
+      },
+      {
+        "center": 11.773161,
+        "relPct": 3.1805,
+        "count": 6361
+      },
+      {
+        "center": 11.81703,
+        "relPct": 2.856,
+        "count": 5712
+      },
+      {
+        "center": 11.860899,
+        "relPct": 2.6175,
+        "count": 5235
+      },
+      {
+        "center": 11.904768,
+        "relPct": 2.3205,
+        "count": 4641
+      },
+      {
+        "center": 11.948638,
+        "relPct": 1.935,
+        "count": 3870
+      },
+      {
+        "center": 11.992507,
+        "relPct": 1.6515,
+        "count": 3303
+      },
+      {
+        "center": 12.036376,
+        "relPct": 1.4285,
+        "count": 2857
+      },
+      {
+        "center": 12.080245,
+        "relPct": 1.2145,
+        "count": 2429
+      },
+      {
+        "center": 12.124114,
+        "relPct": 0.9455,
+        "count": 1891
+      },
+      {
+        "center": 12.167984,
+        "relPct": 0.7615,
+        "count": 1523
+      },
+      {
+        "center": 12.211853,
+        "relPct": 0.5965,
+        "count": 1193
+      },
+      {
+        "center": 12.255722,
+        "relPct": 0.4685,
+        "count": 937
+      },
+      {
+        "center": 12.299591,
+        "relPct": 0.3035,
+        "count": 607
+      },
+      {
+        "center": 12.34346,
+        "relPct": 0.206,
+        "count": 412
+      },
+      {
+        "center": 12.38733,
+        "relPct": 0.153,
+        "count": 306
+      },
+      {
+        "center": 12.431199,
+        "relPct": 0.0715,
+        "count": 143
+      },
+      {
+        "center": 12.475068,
+        "relPct": 0.0525,
+        "count": 105
+      },
+      {
+        "center": 12.518937,
+        "relPct": 0.031,
+        "count": 62
+      },
+      {
+        "center": 12.562807,
+        "relPct": 0.01,
+        "count": 20
+      },
+      {
+        "center": 12.606676,
+        "relPct": 0.005,
+        "count": 10
+      },
+      {
+        "center": 12.650545,
+        "relPct": 0.0015,
+        "count": 3
+      },
+      {
+        "center": 12.694414,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.738283,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.782153,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.826022,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.869891,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.91376,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 12.957629,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.001499,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.045368,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.089237,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.133106,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.176975,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.220845,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.264714,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.308583,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.352452,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.396322,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.440191,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.48406,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.527929,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.571798,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.615668,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.659537,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.703406,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.747275,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.791144,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.835014,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.878883,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.922752,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 13.966621,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 14.01049,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 14.05436,
+        "relPct": 0,
+        "count": 0
+      }
+    ],
+    "all10": [
+      {
+        "center": 8.833924,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 8.877793,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 8.921662,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 8.965531,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.009401,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.05327,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.097139,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.141008,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.184877,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.228747,
+        "relPct": 0.0005,
+        "count": 1
+      },
+      {
+        "center": 9.272616,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.316485,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 9.360354,
+        "relPct": 0.0015,
+        "count": 3
+      },
+      {
+        "center": 9.404223,
+        "relPct": 0.003,
+        "count": 6
+      },
+      {
+        "center": 9.448093,
+        "relPct": 0.009,
+        "count": 18
+      },
+      {
+        "center": 9.491962,
+        "relPct": 0.0155,
+        "count": 31
+      },
+      {
+        "center": 9.535831,
+        "relPct": 0.0195,
+        "count": 39
+      },
+      {
+        "center": 9.5797,
+        "relPct": 0.03,
+        "count": 60
+      },
+      {
+        "center": 9.623569,
+        "relPct": 0.0395,
+        "count": 79
+      },
+      {
+        "center": 9.667439,
+        "relPct": 0.0575,
+        "count": 115
+      },
+      {
+        "center": 9.711308,
+        "relPct": 0.0795,
+        "count": 159
+      },
+      {
+        "center": 9.755177,
+        "relPct": 0.0965,
+        "count": 193
+      },
+      {
+        "center": 9.799046,
+        "relPct": 0.1375,
+        "count": 275
+      },
+      {
+        "center": 9.842916,
+        "relPct": 0.1525,
+        "count": 305
+      },
+      {
+        "center": 9.886785,
+        "relPct": 0.2005,
+        "count": 401
+      },
+      {
+        "center": 9.930654,
+        "relPct": 0.223,
+        "count": 446
+      },
+      {
+        "center": 9.974523,
+        "relPct": 0.2715,
+        "count": 543
+      },
+      {
+        "center": 10.018392,
+        "relPct": 0.328,
+        "count": 656
+      },
+      {
+        "center": 10.062262,
+        "relPct": 0.3855,
+        "count": 771
+      },
+      {
+        "center": 10.106131,
+        "relPct": 0.413,
+        "count": 826
+      },
+      {
+        "center": 10.15,
+        "relPct": 0.5275,
+        "count": 1055
+      },
+      {
+        "center": 10.193869,
+        "relPct": 0.569,
+        "count": 1138
+      },
+      {
+        "center": 10.237738,
+        "relPct": 0.616,
+        "count": 1232
+      },
+      {
+        "center": 10.281608,
+        "relPct": 0.673,
+        "count": 1346
+      },
+      {
+        "center": 10.325477,
+        "relPct": 0.79,
+        "count": 1580
+      },
+      {
+        "center": 10.369346,
+        "relPct": 0.851,
+        "count": 1702
+      },
+      {
+        "center": 10.413215,
+        "relPct": 0.942,
+        "count": 1884
+      },
+      {
+        "center": 10.457084,
+        "relPct": 1.0685,
+        "count": 2137
+      },
+      {
+        "center": 10.500954,
+        "relPct": 1.1225,
+        "count": 2245
+      },
+      {
+        "center": 10.544823,
+        "relPct": 1.158,
+        "count": 2316
+      },
+      {
+        "center": 10.588692,
+        "relPct": 1.2835,
+        "count": 2567
+      },
+      {
+        "center": 10.632561,
+        "relPct": 1.37,
+        "count": 2740
+      },
+      {
+        "center": 10.676431,
+        "relPct": 1.412,
+        "count": 2824
+      },
+      {
+        "center": 10.7203,
+        "relPct": 1.6335,
+        "count": 3267
+      },
+      {
+        "center": 10.764169,
+        "relPct": 1.677,
+        "count": 3354
+      },
+      {
+        "center": 10.808038,
+        "relPct": 1.716,
+        "count": 3432
+      },
+      {
+        "center": 10.851907,
+        "relPct": 1.796,
+        "count": 3592
+      },
+      {
+        "center": 10.895777,
+        "relPct": 1.88,
+        "count": 3760
+      },
+      {
+        "center": 10.939646,
+        "relPct": 1.9305,
+        "count": 3861
+      },
+      {
+        "center": 10.983515,
+        "relPct": 2.0605,
+        "count": 4121
+      },
+      {
+        "center": 11.027384,
+        "relPct": 2.099,
+        "count": 4198
+      },
+      {
+        "center": 11.071253,
+        "relPct": 2.1445,
+        "count": 4289
+      },
+      {
+        "center": 11.115123,
+        "relPct": 2.1765,
+        "count": 4353
+      },
+      {
+        "center": 11.158992,
+        "relPct": 2.257,
+        "count": 4514
+      },
+      {
+        "center": 11.202861,
+        "relPct": 2.2525,
+        "count": 4505
+      },
+      {
+        "center": 11.24673,
+        "relPct": 2.3115,
+        "count": 4623
+      },
+      {
+        "center": 11.290599,
+        "relPct": 2.3205,
+        "count": 4641
+      },
+      {
+        "center": 11.334469,
+        "relPct": 2.3245,
+        "count": 4649
+      },
+      {
+        "center": 11.378338,
+        "relPct": 2.3375,
+        "count": 4675
+      },
+      {
+        "center": 11.422207,
+        "relPct": 2.3435,
+        "count": 4687
+      },
+      {
+        "center": 11.466076,
+        "relPct": 2.3235,
+        "count": 4647
+      },
+      {
+        "center": 11.509946,
+        "relPct": 2.3145,
+        "count": 4629
+      },
+      {
+        "center": 11.553815,
+        "relPct": 2.26,
+        "count": 4520
+      },
+      {
+        "center": 11.597684,
+        "relPct": 2.179,
+        "count": 4358
+      },
+      {
+        "center": 11.641553,
+        "relPct": 2.2415,
+        "count": 4483
+      },
+      {
+        "center": 11.685422,
+        "relPct": 2.155,
+        "count": 4310
+      },
+      {
+        "center": 11.729292,
+        "relPct": 2.112,
+        "count": 4224
+      },
+      {
+        "center": 11.773161,
+        "relPct": 2.131,
+        "count": 4262
+      },
+      {
+        "center": 11.81703,
+        "relPct": 1.9885,
+        "count": 3977
+      },
+      {
+        "center": 11.860899,
+        "relPct": 1.935,
+        "count": 3870
+      },
+      {
+        "center": 11.904768,
+        "relPct": 1.8825,
+        "count": 3765
+      },
+      {
+        "center": 11.948638,
+        "relPct": 1.8155,
+        "count": 3631
+      },
+      {
+        "center": 11.992507,
+        "relPct": 1.7495,
+        "count": 3499
+      },
+      {
+        "center": 12.036376,
+        "relPct": 1.6905,
+        "count": 3381
+      },
+      {
+        "center": 12.080245,
+        "relPct": 1.5805,
+        "count": 3161
+      },
+      {
+        "center": 12.124114,
+        "relPct": 1.555,
+        "count": 3110
+      },
+      {
+        "center": 12.167984,
+        "relPct": 1.4845,
+        "count": 2969
+      },
+      {
+        "center": 12.211853,
+        "relPct": 1.3855,
+        "count": 2771
+      },
+      {
+        "center": 12.255722,
+        "relPct": 1.3045,
+        "count": 2609
+      },
+      {
+        "center": 12.299591,
+        "relPct": 1.2295,
+        "count": 2459
+      },
+      {
+        "center": 12.34346,
+        "relPct": 1.1785,
+        "count": 2357
+      },
+      {
+        "center": 12.38733,
+        "relPct": 1.045,
+        "count": 2090
+      },
+      {
+        "center": 12.431199,
+        "relPct": 1.024,
+        "count": 2048
+      },
+      {
+        "center": 12.475068,
+        "relPct": 0.97,
+        "count": 1940
+      },
+      {
+        "center": 12.518937,
+        "relPct": 0.8805,
+        "count": 1761
+      },
+      {
+        "center": 12.562807,
+        "relPct": 0.8185,
+        "count": 1637
+      },
+      {
+        "center": 12.606676,
+        "relPct": 0.7445,
+        "count": 1489
+      },
+      {
+        "center": 12.650545,
+        "relPct": 0.682,
+        "count": 1364
+      },
+      {
+        "center": 12.694414,
+        "relPct": 0.625,
+        "count": 1250
+      },
+      {
+        "center": 12.738283,
+        "relPct": 0.545,
+        "count": 1090
+      },
+      {
+        "center": 12.782153,
+        "relPct": 0.551,
+        "count": 1102
+      },
+      {
+        "center": 12.826022,
+        "relPct": 0.4615,
+        "count": 923
+      },
+      {
+        "center": 12.869891,
+        "relPct": 0.43,
+        "count": 860
+      },
+      {
+        "center": 12.91376,
+        "relPct": 0.402,
+        "count": 804
+      },
+      {
+        "center": 12.957629,
+        "relPct": 0.3335,
+        "count": 667
+      },
+      {
+        "center": 13.001499,
+        "relPct": 0.313,
+        "count": 626
+      },
+      {
+        "center": 13.045368,
+        "relPct": 0.249,
+        "count": 498
+      },
+      {
+        "center": 13.089237,
+        "relPct": 0.2365,
+        "count": 473
+      },
+      {
+        "center": 13.133106,
+        "relPct": 0.203,
+        "count": 406
+      },
+      {
+        "center": 13.176975,
+        "relPct": 0.165,
+        "count": 330
+      },
+      {
+        "center": 13.220845,
+        "relPct": 0.149,
+        "count": 298
+      },
+      {
+        "center": 13.264714,
+        "relPct": 0.1265,
+        "count": 253
+      },
+      {
+        "center": 13.308583,
+        "relPct": 0.1,
+        "count": 200
+      },
+      {
+        "center": 13.352452,
+        "relPct": 0.077,
+        "count": 154
+      },
+      {
+        "center": 13.396322,
+        "relPct": 0.0685,
+        "count": 137
+      },
+      {
+        "center": 13.440191,
+        "relPct": 0.048,
+        "count": 96
+      },
+      {
+        "center": 13.48406,
+        "relPct": 0.0405,
+        "count": 81
+      },
+      {
+        "center": 13.527929,
+        "relPct": 0.0355,
+        "count": 71
+      },
+      {
+        "center": 13.571798,
+        "relPct": 0.0195,
+        "count": 39
+      },
+      {
+        "center": 13.615668,
+        "relPct": 0.02,
+        "count": 40
+      },
+      {
+        "center": 13.659537,
+        "relPct": 0.016,
+        "count": 32
+      },
+      {
+        "center": 13.703406,
+        "relPct": 0.008,
+        "count": 16
+      },
+      {
+        "center": 13.747275,
+        "relPct": 0.004,
+        "count": 8
+      },
+      {
+        "center": 13.791144,
+        "relPct": 0.0025,
+        "count": 5
+      },
+      {
+        "center": 13.835014,
+        "relPct": 0.0005,
+        "count": 1
+      },
+      {
+        "center": 13.878883,
+        "relPct": 0.002,
+        "count": 4
+      },
+      {
+        "center": 13.922752,
+        "relPct": 0.0005,
+        "count": 1
+      },
+      {
+        "center": 13.966621,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 14.01049,
+        "relPct": 0,
+        "count": 0
+      },
+      {
+        "center": 14.05436,
+        "relPct": 0,
+        "count": 0
+      }
+    ]
+  }
+}
